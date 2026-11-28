@@ -1,0 +1,545 @@
+Error: {0}	Fehler: {0}
+Something went wrong:\n\n{0}	Etwas ist schiefgelaufen:\n\n{0}
+"{0}" didn't back up	„{0}“ hat nicht gesichert
+"{0}" hasn't backed up for a while	„{0}“ hat seit einer Weile nicht gesichert
+"{0}" backed up, with problems	„{0}“ hat gesichert, mit Problemen
+The scheduled backup on {0} didn't work: {1}	Die geplante Sicherung am {0} hat nicht funktioniert: {1}
+Last backed up {0}. It should run: {1}.	Zuletzt gesichert {0}. Sie soll laufen: {1}.
+It hasn't backed up since it was scheduled. It should run: {0}.	Seit der Planung wurde nicht gesichert. Sie soll laufen: {0}.
+The scheduled backup on {0} ran, but {1} couldn't be copied.	Die geplante Sicherung am {0} lief, aber {1} konnten nicht kopiert werden.
+For example: {0}	Zum Beispiel: {0}
+see its history for what went wrong.	was schiefging, steht in ihrem Verlauf.
+Its last try said: {0}	Beim letzten Versuch hieß es: {0}
+{0}.tmp	{0}.tmp
+Azeem Bukhari	Azeem Bukhari
+less than a second	weniger als eine Sekunde
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+{0}.damaged	{0}.damaged
+{0}.saving	{0}.saving
+Stopped.	Gestoppt.
+Not empty, so it was left in place	Nicht leer, daher an Ort und Stelle gelassen
+It's no longer there.	Es ist nicht mehr da.
+A file called "{0}" is already there.	Eine Datei namens „{0}“ ist schon da.
+Not enough free space in {0}.	Nicht genug freier Platz in {0}.
+It changed while it was being copied. It'll be copied next time.	Sie hat sich beim Kopieren geändert. Sie wird beim nächsten Mal kopiert.
+The copy didn't match the original when it was read back (the drive may be failing). It'll be tried again next time.	Die Kopie stimmte beim Zurücklesen nicht mit dem Original überein (das Laufwerk ist vielleicht defekt). Beim nächsten Mal wird es erneut versucht.
+Copied, but couldn't be removed from the source: {0}	Kopiert, konnte aber nicht aus der Quelle entfernt werden: {0}
+There's a file called "{0}" where a folder is needed.	Dort, wo ein Ordner gebraucht wird, liegt eine Datei namens „{0}“.
+not enough space	nicht genug Platz
+In use by another program. It'll be tried again next time.	Von einem anderen Programm verwendet. Beim nächsten Mal wird es erneut versucht.
+Access denied (it may be read-only, or need permissions you don't have).	Zugriff verweigert (vielleicht schreibgeschützt, oder es braucht Berechtigungen, die Sie nicht haben).
+The path is too long for that drive.	Der Pfad ist für dieses Laufwerk zu lang.
+Copied	Kopiert
+Updated	Aktualisiert
+Removed from the source	Aus der Quelle entfernt
+Deleted (kept as an old version)	Gelöscht (als alte Version aufbewahrt)
+Deleted	Gelöscht
+Renamed	Umbenannt
+Created folder	Ordner angelegt
+Removed folder	Ordner entfernt
+FAILED  {0} in {1}: {2} — {3}	FAILED  {0} in {1}: {2} — {3}
+Left    {0} in {1} — {2}	Left    {0} in {1} — {2}
+{0} in {1}: {2}{3}	{0} in {1}: {2}{3}
+ ({0} bytes)	 ({0} bytes)
+System Volume Information	System Volume Information
+The folder itself	Der Ordner selbst
+Folder not found: {0}	Ordner nicht gefunden: {0}
+Access is denied.	Zugriff verweigert.
+Folder 1	Ordner 1
+Folder 2	Ordner 2
+USB drive	USB-Laufwerk
+Network drive	Netzlaufwerk
+Disc	Disc
+Local disk	Lokaler Datenträger
+No folder chosen.	Kein Ordner gewählt.
+Drive {0} isn't connected.	Laufwerk {0} ist nicht angeschlossen.
+The drive	Das Laufwerk
+{0} (was {1}) isn't connected. {2} is now a different drive, so KUDUSYNC won't use it. If you formatted or replaced the drive, edit the pair and choose the folder again.	{0} (früher {1}) ist nicht angeschlossen. {2} ist jetzt ein anderes Laufwerk, daher nutzt KUDUSYNC es nicht. Wenn Sie das Laufwerk formatiert oder ersetzt haben, bearbeiten Sie das Paar und wählen Sie den Ordner neu.
+{0} ({1}) isn't connected.	{0} ({1}) ist nicht angeschlossen.
+Not chosen	Nicht gewählt
+Network share {0}	Netzwerkfreigabe {0}
+Drive {0}	Laufwerk {0}
+~$*; *.tmp; Thumbs.db	~$*; *.tmp; Thumbs.db
+Every day at {0}	Jeden Tag um {0}
+{0} at {1}	{0} um {1}
+Every hour	Jede Stunde
+Every {0} hours	Alle {0} Stunden
+When you sign in to Windows	Wenn Sie sich bei Windows anmelden
+Only when you run it	Nur wenn Sie es starten
+Sun	So
+Mon	Mo
+Tue	Di
+Wed	Mi
+Thu	Do
+Fri	Fr
+Sat	Sa
+Every day	Jeden Tag
+Weekdays	Werktage
+Weekends	Wochenende
+No days	Keine Tage
+Source	Quelle
+Destination	Ziel
+Mirror	Spiegeln
+Update	Aktualisieren
+Two-way sync	Zwei-Wege-Abgleich
+Move	Verschieben
+The destination becomes an exact copy of the source. Files removed from the source are removed from the destination too.	Das Ziel wird eine genaue Kopie der Quelle. Dateien, die aus der Quelle entfernt werden, werden auch am Ziel entfernt.
+New and changed files are copied to the destination. Nothing is ever deleted there.	Neue und geänderte Dateien werden ans Ziel kopiert. Dort wird nie etwas gelöscht.
+Changes on either side are copied to the other, deletions included. If a file changed on both sides, both copies are kept.	Änderungen auf einer Seite werden auf die andere kopiert, Löschungen eingeschlossen. Hat sich eine Datei auf beiden Seiten geändert, werden beide Kopien behalten.
+Files are copied to the destination and then removed from the source.	Dateien werden ans Ziel kopiert und dann aus der Quelle entfernt.
+Not kept (deleted permanently)	Nicht aufbewahrt (endgültig gelöscht)
+Kept forever	Für immer aufbewahrt
+Kept for 1 day	1 Tag aufbewahrt
+Kept for {0} days	{0} Tage aufbewahrt
+KUDUSYNC login for {0}	KUDUSYNC login for {0}
+This isn't a network path.	Das ist kein Netzwerkpfad.
+Couldn't sign in to {0}: {1}. Edit the pair to update the login.	Anmeldung bei {0} fehlgeschlagen: {1}. Bearbeiten Sie das Paar, um die Anmeldung zu aktualisieren.
+Couldn't connect to {0}: {1}.	Keine Verbindung zu {0}: {1}.
+Couldn't reach {0}. Check that it's switched on and connected to the network (if it needs a login, edit the pair and sign in).	{0} war nicht erreichbar. Prüfen Sie, dass es eingeschaltet und mit dem Netzwerk verbunden ist (braucht es eine Anmeldung, bearbeiten Sie das Paar und melden Sie sich an).
+Couldn't reach {0}.	{0} war nicht erreichbar.
+This isn't a .NET binary-serialized file.	This isn't a .NET binary-serialized file.
+Unsupported serialization format version.	Unsupported serialization format version.
+The file nests its data too deeply.	The file nests its data too deeply.
+Unknown class reference.	Unknown class reference.
+Unsupported array shape.	Unsupported array shape.
+Array too large.	Array too large.
+Unsupported record type {0}.	Unsupported record type {0}.
+The file ended too early.	The file ended too early.
+The file is damaged.	The file is damaged.
+Too many members.	Too many members.
+Unsupported value type {0}.	Unsupported value type {0}.
+_KUDUSYNC History	_KUDUSYNC History
+Pair	Paar
+New folder	Neuer Ordner
+Name's capitalisation changed	Groß-/Kleinschreibung des Namens geändert
+Same size and time, but different contents	Gleiche Größe und Zeit, aber anderer Inhalt
+Different from the source (the destination's copy is newer)	Anders als in der Quelle (die Kopie am Ziel ist neuer)
+Changed	Geändert
+Not in the source	Nicht in der Quelle
+Renamed or moved in the source	In der Quelle umbenannt oder verschoben
+New	Neu
+Its files were moved	Seine Dateien wurden verschoben
+Moved	Verschoben
+Already in the destination	Schon am Ziel
+Moved (replaces the destination's copy)	Verschoben (ersetzt die Kopie am Ziel)
+Deleted in {0}	In {0} gelöscht
+Changed in {0}	In {0} geändert
+Changed in {0} after it was deleted in {1}: the change is kept	In {0} geändert, nachdem sie in {1} gelöscht wurde: Die Änderung bleibt erhalten
+New in {0}	Neu in {0}
+Different files with the same name on both sides	Verschiedene Dateien mit gleichem Namen auf beiden Seiten
+Changed on both sides	Auf beiden Seiten geändert
+{2}: the older copy (in {0}) is kept as "{1}"	{2}: Die ältere Kopie (in {0}) wird als „{1}“ aufbewahrt
+{0}: the newer copy keeps the name	{0}: Die neuere Kopie behält den Namen
+{0}: the older copy, kept on both sides	{0}: die ältere Kopie, auf beiden Seiten aufbewahrt
+Renamed or moved in {0}	In {0} umbenannt oder verschoben
+{0} (conflict {1}{2}){3}	{0} (Konflikt {1}{2}){3}
+Didn't run	Nicht gelaufen
+{0} moved	{0} verschoben
+{0} copied	{0} kopiert
+{0} updated	{0} aktualisiert
+{0} renamed	{0} umbenannt
+{0} deleted	{0} gelöscht
+{0} (both kept)	{0} (beide behalten)
+{0} couldn't be done	{0} konnten nicht erledigt werden
+Already in step, nothing to do	Schon abgeglichen, nichts zu tun
+Stopped: {0}	Gestoppt: {0}
+Done	Fertig
+Done, with problems	Fertig, mit Problemen
+Failed	Fehlgeschlagen
+Stopped	Gestoppt
+Skipped	Übersprungen
+{0} {1}.txt	{0} {1}.txt
+KUDUSYNC {0} · {1}	KUDUSYNC {0} · {1}
+Mode:        {0}	Mode:        {0}
+Started by:  {0}	Started by:  {0}
+Started:     {0}	Started:     {0}
+Finished:    {0}	Finished:    {0}
+Result:      {0} · {1}	Result:      {0} · {1}
+Note: {0}	Note: {0}
+You	Sie
+Schedule	Planen
+Live sync	Live-Abgleich
+Drive plugged in	Laufwerk angeschlossen
+Right-click menu	Rechtsklickmenü
+Paused for safety: {0} Open KUDUSYNC and run it yourself if this is right.	Sicherheitshalber angehalten: {0} Öffnen Sie KUDUSYNC und starten Sie es selbst, wenn das so stimmt.
+KUDUSYNC -	KUDUSYNC -
+Sunday	Sonntag
+Monday	Montag
+Tuesday	Dienstag
+Wednesday	Mittwoch
+Thursday	Donnerstag
+Friday	Freitag
+Saturday	Samstag
+This pair has no schedule.	Dieses Paar hat keinen Zeitplan.
+Runs the KUDUSYNC pair "{0}" ({1}).	Führt das KUDUSYNC-Paar „{0}“ ({1}) aus.
+{0}.xml	{0}.xml
+Windows Task Scheduler said: {0}	Die Windows-Aufgabenplanung meldete: {0}
+Task Scheduler is only on Windows.	Die Aufgabenplanung gibt es nur unter Windows.
+Task Scheduler didn't respond.	Die Aufgabenplanung hat nicht geantwortet.
+"{0}" is already running.	„{0}“ läuft schon.
+The two folders are the same, or one is inside the other ({0} and {1}). Edit the pair to choose different folders.	Die beiden Ordner sind gleich, oder einer liegt im anderen ({0} und {1}). Bearbeiten Sie das Paar und wählen Sie andere Ordner.
+The source folder {0} wasn't found.	Der Quellordner {0} wurde nicht gefunden.
+The folder {0} wasn't found. (It was there at the last sync, so KUDUSYNC won't treat everything in it as deleted.)	Der Ordner {0} wurde nicht gefunden. (Beim letzten Abgleich war er da, daher behandelt KUDUSYNC nicht alles darin als gelöscht.)
+Couldn't compare the contents of {0}: {1}	Der Inhalt von {0} konnte nicht verglichen werden: {1}
+{0}: couldn't read {1}. Nothing in that folder was changed.	{0}: {1} konnte nicht gelesen werden. In diesem Ordner wurde nichts geändert.
+{0}: {1} to other folders skipped.	{0}: {1} zu anderen Ordnern übersprungen.
+{0} left alone because a file on one side has the same name as a folder on the other: {1}	{0} unverändert gelassen, weil eine Datei auf einer Seite so heißt wie ein Ordner auf der anderen: {1}
+The {0} folder is empty, so this would delete all {1} in the {2}. If the folder was emptied by mistake, or a drive isn't working, don't go ahead.	Der Ordner {0} ist leer, daher würde dies alle {1} im {2} löschen. Wurde der Ordner versehentlich geleert oder funktioniert ein Laufwerk nicht, machen Sie nicht weiter.
+This would delete {0}, more than half of the {1} in the {2}.	Dies würde {0} löschen, mehr als die Hälfte der {1} im {2}.
+The {0} needs {1} but only has {2} free. Files that don't fit will be skipped.	Das {0} braucht {1}, hat aber nur {2} frei. Dateien, die nicht passen, werden übersprungen.
+Couldn't save the record of this sync: {0}	Die Aufzeichnung dieses Abgleichs konnte nicht gespeichert werden: {0}
+{0}.lock	{0}.lock
+Theme	Design
+Notify	Benachrichtigen
+Sync with KUDUSYNC	Mit KUDUSYNC abgleichen
+Back up this folder with KUDUSYNC…	Diesen Ordner mit KUDUSYNC sichern…
+"{0}" --tray	"{0}" --tray
+Echo	Echo
+Contribute	Contribute
+Synchronize	Synchronize
+Microsoft	Microsoft
+This file isn't SyncToy settings that can be read.	Diese Datei enthält keine lesbaren SyncToy-Einstellungen.
+SyncToy pair	SyncToy-Paar
+Missing theme resource {0}	Missing theme resource {0}
+Light	Hell
+Styles	Styles
+Dark	Dunkel
+Application	Application
+Choose a folder for the copy.	Wählen Sie einen Ordner für die Kopie.
+Choose a folder outside the backup, so the copy and the backup stay apart.	Wählen Sie einen Ordner außerhalb der Sicherung, damit Kopie und Sicherung getrennt bleiben.
+Choose a folder outside the kept versions.	Wählen Sie einen Ordner außerhalb der aufbewahrten Versionen.
+Choose an empty folder (or a new one), so nothing in it is mixed up or replaced.	Wählen Sie einen leeren (oder neuen) Ordner, damit darin nichts vermischt oder ersetzt wird.
+Error message shown: {0}	Error message shown: {0}
+All files	Alle Dateien
+Save	Speichern
+Cancel	Abbrechen
+KUDUSYNC	KUDUSYNC
+Folder pairs	Ordnerpaare
+Import from SyncToy	Aus SyncToy importieren
+History	Verlauf
+Settings	Einstellungen
+About	Info
+A sync is still running. Stop it and close KUDUSYNC?	Ein Abgleich läuft noch. Ihn stoppen und KUDUSYNC schließen?
+Back up now	Jetzt sichern
+Run it again	Noch einmal ausführen
+What happened	Was passiert ist
+Put away	Wegräumen
+…and {0} more backups to look at.	…und {0} weitere Sicherungen zum Ansehen.
+KUDUSYNC {0} is available	KUDUSYNC {0} ist verfügbar
+New pair	Neues Paar
+ · next scheduled: {0}, {1}	· nächster geplanter Lauf: {0}, {1}
+Sync all	Alle abgleichen
+Runs every pair that's included in "Sync all", one after another	Führt jedes Paar, das bei „Alle abgleichen“ dabei ist, nacheinander aus
+today	heute
+tomorrow	morgen
+Not run yet	Noch nicht gelaufen
+· Live	· Live
+Keep your folders in step	Halten Sie Ihre Ordner gleich
+Pick two folders (on this PC, a USB drive or a network share) and how to keep them in step: mirror, update, two-way sync or move. Run them when you like, on a schedule, or as files change.	Wählen Sie zwei Ordner (auf diesem PC, einem USB-Laufwerk oder einer Netzwerkfreigabe) und wie sie gleich gehalten werden: spiegeln, aktualisieren, in beide Richtungen abgleichen oder verschieben. Führen Sie es aus, wann Sie wollen, nach Zeitplan oder sobald sich Dateien ändern.
+Create a folder pair	Ein Ordnerpaar anlegen
+No folder pairs yet	Noch keine Ordnerpaare
+Edit	Bearbeiten
+More	Mehr
+{0} · started by {1}	{0} · gestartet von {1}
+Open the log	Das Protokoll öffnen
+Last run	Letzter Lauf
+ · next {0}	· nächster {0}
+Runs	Läufe
+On: syncs {0} after files change{1}	An: gleicht {0} nach Dateiänderungen ab{1}
+(needs KUDUSYNC in the notification area: see Settings)	(braucht KUDUSYNC im Infobereich: siehe Einstellungen)
+Shows a notification when {0} is plugged in	Zeigt eine Benachrichtigung, wenn {0} angeschlossen wird
+Files	Dateien
+Open	Öffnen
+Open ({0})	Öffnen ({0})
+Replaced and deleted files	Ersetzte und gelöschte Dateien
+every copy is checked against the original	jede Kopie wird mit dem Original verglichen
+files are compared by contents, not just size and date	Dateien werden nach Inhalt verglichen, nicht nur nach Größe und Datum
+renamed files are renamed, not copied again	umbenannte Dateien werden umbenannt, nicht neu kopiert
+not included in "Sync all"	nicht bei „Alle abgleichen“ dabei
+Also	Außerdem
+Sync now	Jetzt abgleichen
+Preview	Vorschau
+Earlier versions	Frühere Versionen
+Running elsewhere right now (on a schedule or in the notification area)…	Läuft gerade woanders (nach Zeitplan oder im Infobereich)…
+{0} seconds	{0} Sekunden
+a minute	einer Minute
+{0} minutes	{0} Minuten
+Only {0}	Nur {0}
+except {0}	außer {0}
+leaving out the folders {0}	ohne die Ordner {0}
+skipping hidden files	versteckte Dateien werden übersprungen
+skipping system files	Systemdateien werden übersprungen
+Not connected	Nicht verbunden
+Problem	Problem
+ · {0} free	· {0} frei
+ · signed in as {0}	· angemeldet als {0}
+The folder will be created when the pair runs.	Der Ordner wird angelegt, wenn das Paar läuft.
+Duplicate	Duplizieren
+Forget what was synced (start afresh)	Vergessen, was abgeglichen wurde (neu beginnen)
+Delete pair	Paar löschen
+{0} backup	Sicherung von {0}
+Drive {0} backup	Sicherung von Laufwerk {0}
+The pair was saved, but its schedule couldn't be set up.\n\n{0}	Das Paar wurde gespeichert, aber sein Zeitplan konnte nicht eingerichtet werden.\n\n{0}
+{0} (copy)	{0} (Kopie)
+Forget what "{0}" last synced?\n\nThe next run is then treated as the first one: nothing is deleted, files that differ are kept on both sides, and renamed files are copied again.	Vergessen, was „{0}“ zuletzt abgeglichen hat?\n\nDer nächste Lauf gilt dann als der erste: Es wird nichts gelöscht, abweichende Dateien bleiben auf beiden Seiten, und umbenannte Dateien werden neu kopiert.
+Delete the pair "{0}"?\n\nNo files are deleted: both folders stay as they are.	Das Paar „{0}“ löschen?\n\nEs werden keine Dateien gelöscht: Beide Ordner bleiben, wie sie sind.
+No folder pair uses {0} yet.\n\nCreate one to back it up?	Noch kein Ordnerpaar nutzt {0}.\n\nEines anlegen, um es zu sichern?
+Imported {0}. Check each one before running it: SyncToy's last-sync information can't be imported, so the first run of a two-way pair keeps both copies of files that differ.	{0} importiert. Prüfen Sie jedes, bevor Sie es ausführen: Die letzten Abgleichsdaten von SyncToy können nicht übernommen werden, daher behält der erste Lauf eines Zwei-Wege-Paars beide Kopien abweichender Dateien.
+{0} of {1}	{0} von {1}
+{0} looked at	{0} angesehen
+"{0}" needs a look before it runs:\n\n{1}	„{0}“ muss angesehen werden, bevor es läuft:\n\n{1}
+{0}\n\nGo ahead anyway? (Choose No to see the preview instead.)	{0}\n\nTrotzdem weitermachen? (Wählen Sie Nein, um stattdessen die Vorschau zu sehen.)
+Stopped before anything was changed.	Gestoppt, bevor etwas geändert wurde.
+Starting…	Wird gestartet…
+Comparing	Wird verglichen
+Comparing · pair {0}	Wird verglichen · Paar {0}
+Looking at both folders. Nothing is changed yet.	Beide Ordner werden angesehen. Noch wird nichts geändert.
+Stop	Stopp
+Preview · pair {0}	Vorschau · Paar {0}
+to move	zu verschieben
+new	neu
+changed	geändert
+renamed	umbenannt
+deleted (kept as old versions)	gelöscht (als alte Versionen aufbewahrt)
+deleted	gelöscht
+changed on both sides	auf beiden Seiten geändert
+already copied (removed from the source)	schon kopiert (aus der Quelle entfernt)
+to copy	zu kopieren
+All	Alle
+Both changed	Beide geändert
+Folders	Ordner
+Already in step	Schon abgeglichen
+Both folders match. There's nothing to do.	Beide Ordner stimmen überein. Es gibt nichts zu tun.
+Move now	Jetzt verschieben
+Untick anything you don't want done this time. It'll be offered again next time.	Entfernen Sie den Haken bei allem, was diesmal nicht passieren soll. Es wird beim nächsten Mal wieder angeboten.
+Back	Zurück
+Showing the first {0}; all {1} will be done.	Die ersten {0} werden gezeigt; alle {1} werden erledigt.
+Untick to skip this time	Haken entfernen, um es diesmal zu überspringen
+{0} · in {1}	{0} · in {1}
+Keep both	Beide behalten
+Copy (both kept)	Kopieren (beide behalten)
+Move (replace)	Verschieben (ersetzen)
+Already copied	Schon kopiert
+Delete	Löschen
+Rename	Umbenennen
+Remove folder	Ordner entfernen
+Moving	Wird verschoben
+Syncing	Wird abgeglichen
+Syncing · pair {0}	Wird abgeglichen · Paar {0}
+You can stop at any time: whatever is half-copied is cleaned up, and the rest happens next time.	Sie können jederzeit stoppen: Halb Kopiertes wird aufgeräumt, und der Rest passiert beim nächsten Mal.
+ · {0} of {1}	· {0} von {1}
+ · about {0} left	· noch etwa {0}
+ · {0} couldn't be done	· {0} konnten nicht erledigt werden
+…the log has the full list.	…die vollständige Liste steht im Protokoll.
+Open {0}	{0} öffnen
+All done.	Alles erledigt.
+Done. Anything that couldn't be done will be tried again next time.	Fertig. Was nicht erledigt werden konnte, wird beim nächsten Mal erneut versucht.
+Log	Protokoll
+Nothing has run yet.	Noch ist nichts gelaufen.
+Every run of every pair: from this window, on a schedule, by live sync or from a notification.	Jeder Lauf jedes Paars: aus diesem Fenster, nach Zeitplan, durch Live-Abgleich oder aus einer Benachrichtigung.
+Open the logs folder	Den Protokollordner öffnen
+{0}: done, both copies kept of {1}	{0}: fertig, von {1} beide Kopien behalten
+{0}: done	{0}: fertig
+{0}: done, with problems	{0}: fertig, mit Problemen
+{0}: didn't sync	{0}: nicht abgeglichen
+{0}: stopped	{0}: gestoppt
+{0}: paused	{0}: angehalten
+Settings · KUDUSYNC	Einstellungen · KUDUSYNC
+Appearance	Aussehen
+Same as Windows	Wie Windows
+Language	Sprache
+In the background	Im Hintergrund
+Run KUDUSYNC in the notification area when Windows starts	KUDUSYNC beim Start von Windows im Infobereich ausführen
+Needed for live sync and for notifications when a pair's drive is plugged in. Schedules work without it.	Nötig für den Live-Abgleich und für Benachrichtigungen, wenn das Laufwerk eines Paars angeschlossen wird. Zeitpläne funktionieren auch ohne.
+After a scheduled or automatic sync, notify me	Nach einem geplanten oder automatischen Abgleich benachrichtigen
+Always	Immer
+Only about problems	Nur bei Problemen
+Never	Nie
+Live sync only speaks up about problems.	Der Live-Abgleich meldet sich nur bei Problemen.
+Pause a scheduled or automatic sync that would delete more than half of the files	Einen geplanten oder automatischen Abgleich anhalten, der mehr als die Hälfte der Dateien löschen würde
+A sync that would empty a folder completely (for example when the source drive is blank) always waits for you.	Ein Abgleich, der einen Ordner ganz leeren würde (etwa wenn das Quelllaufwerk leer ist), wartet immer auf Sie.
+File Explorer	Datei-Explorer
+Add "Sync with KUDUSYNC" and "Back up this folder" to folders' right-click menu	„Mit KUDUSYNC abgleichen“ und „Diesen Ordner sichern“ zum Rechtsklickmenü von Ordnern hinzufügen
+For your Windows account only. On Windows 11 it's under "Show more options".	Nur für Ihr Windows-Konto. Unter Windows 11 steht es unter „Weitere Optionen anzeigen“.
+Updates	Updates
+Check for a new KUDUSYNC version when it starts	Beim Start nach einer neuen KUDUSYNC-Version suchen
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	Fragt GitHub nur nach der neuesten Versionsnummer. Ohne Nachfrage wird nichts heruntergeladen.
+About KUDUSYNC	Über KUDUSYNC
+Close	Schließen
+Version {0} · Keep folders in step	Version {0} · Ordner gleich halten
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Lizenz
+MIT · free and open source	MIT · frei und quelloffen
+View	Ansehen
+Source code	Quellcode
+Your data	Ihre Daten
+Kept next to the program (portable)	Neben dem Programm aufbewahrt (portabel)
+Pairs and logs are kept on this PC only	Paare und Protokolle werden nur auf diesem PC aufbewahrt
+Third-party	Drittanbieter
+Third-party notices	Hinweise zu Drittanbietern
+KUDUSYNC never deletes a file without keeping a copy first, unless you tell a pair not to. Replaced and deleted files go to a "_KUDUSYNC History" folder and are cleaned up after the number of days you choose.	KUDUSYNC löscht nie eine Datei, ohne vorher eine Kopie aufzubewahren, außer Sie sagen einem Paar, das nicht zu tun. Ersetzte und gelöschte Dateien kommen in einen Ordner „_KUDUSYNC History“ und werden nach der von Ihnen gewählten Anzahl von Tagen aufgeräumt.
+Check for updates	Nach Updates suchen
+Couldn't find any published version yet.	Es wurde noch keine veröffentlichte Version gefunden.
+KUDUSYNC {0} is available. Open the download page?	KUDUSYNC {0} ist verfügbar. Die Download-Seite öffnen?
+You have the latest version.	Sie haben die neueste Version.
+Couldn't check for updates. Check your internet connection and try again.	Konnte nicht nach Updates suchen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.
+Import from SyncToy · KUDUSYNC	Aus SyncToy importieren · KUDUSYNC
+These folder pairs were found in SyncToy's settings. Echo becomes Mirror, Contribute becomes Update, and Synchronize becomes Two-way sync.	Diese Ordnerpaare wurden in den SyncToy-Einstellungen gefunden. Echo wird zu Spiegeln, Contribute zu Aktualisieren und Synchronize zu Zwei-Wege-Abgleich.
+Already in KUDUSYNC	Schon in KUDUSYNC
+SyncToy's settings couldn't be read: {0}	Die SyncToy-Einstellungen konnten nicht gelesen werden: {0}
+No folder pairs were found in SyncToy's settings.	In den SyncToy-Einstellungen wurden keine Ordnerpaare gefunden.
+Import	Importieren
+Sign in to {0}	Bei {0} anmelden
+Saved in Windows Credential Manager for your account, so scheduled syncs can sign in too. KUDUSYNC never stores it itself.	In der Windows-Anmeldeinformationsverwaltung für Ihr Konto gespeichert, damit sich auch geplante Abgleiche anmelden können. KUDUSYNC speichert es nie selbst.
+User name (like NAS\\azeem or azeem@example.com)	Benutzername (etwa NAS\\azeem oder azeem@example.com)
+Password	Passwort
+Test and save	Testen und speichern
+Sign in · KUDUSYNC	Anmelden · KUDUSYNC
+Checking…	Wird geprüft…
+Couldn't sign in: {0}	Anmeldung fehlgeschlagen: {0}
+Keep for 7 days	7 Tage aufbewahren
+Keep for 30 days	30 Tage aufbewahren
+Keep for 90 days	90 Tage aufbewahren
+Keep for a year	Ein Jahr aufbewahren
+Keep forever	Für immer aufbewahren
+Don't keep them (delete permanently)	Nicht aufbewahren (endgültig löschen)
+Only when I run it	Nur wenn ich es starte
+On certain days	An bestimmten Tagen
+Every few hours	Alle paar Stunden
+When I sign in to Windows	Wenn ich mich bei Windows anmelde
+Skip hidden files and folders	Versteckte Dateien und Ordner überspringen
+Skip Windows system files	Windows-Systemdateien überspringen
+Keep them in a folder of my choice	In einem Ordner meiner Wahl aufbewahren
+Check every copy against the original (slower, catches failing drives)	Jede Kopie mit dem Original vergleichen (langsamer, erkennt defekte Laufwerke)
+Compare file contents too, to catch changes that keep the same size and date (slower: reads the files on both sides)	Auch den Dateiinhalt vergleichen, um Änderungen bei gleicher Größe und gleichem Datum zu finden (langsamer: liest die Dateien auf beiden Seiten)
+When a file is renamed or moved, rename it on the other side instead of copying it again	Wird eine Datei umbenannt oder verschoben, sie auf der anderen Seite umbenennen statt neu zu kopieren
+Live sync: sync a short while after files change	Live-Abgleich: kurz nach Dateiänderungen abgleichen
+Show a notification when the drive is plugged in	Eine Benachrichtigung zeigen, wenn das Laufwerk angeschlossen wird
+Include in "Sync all"	Bei „Alle abgleichen“ einbeziehen
+New folder pair	Neues Ordnerpaar
+Edit {0}	{0} bearbeiten
+{0} · KUDUSYNC	{0} · KUDUSYNC
+Edit folder pair	Ordnerpaar bearbeiten
+Name	Name
+What to do	Was getan wird
+Which files	Welche Dateien
+Include files matching (separate with ;)	Dateien einbeziehen, die passen zu (mit ; trennen)
+Leave out files matching	Dateien auslassen, die passen zu
+Files that are left out are never copied or deleted, on either side.	Ausgelassene Dateien werden auf keiner Seite kopiert oder gelöscht.
+Files a sync replaces or deletes are moved to a "_KUDUSYNC History" folder on that drive first, so a mistake can be undone.	Dateien, die ein Abgleich ersetzt oder löscht, werden zuerst in einen Ordner „_KUDUSYNC History“ auf diesem Laufwerk verschoben, damit sich ein Fehler rückgängig machen lässt.
+{0} days	{0} Tage
+Browse…	Durchsuchen…
+Choose where to keep replaced and deleted files	Wählen, wo ersetzte und gelöschte Dateien aufbewahrt werden
+Checks	Prüfungen
+Running automatically	Automatisch ausführen
+at	um
+Schedules use Windows Task Scheduler, so they run even when KUDUSYNC is closed. They run while you're signed in to Windows (a locked screen is fine). If the PC was off or you were signed out, the sync runs as soon as you're back.	Zeitpläne nutzen die Windows-Aufgabenplanung und laufen daher auch, wenn KUDUSYNC geschlossen ist. Sie laufen, solange Sie bei Windows angemeldet sind (ein gesperrter Bildschirm ist in Ordnung). War der PC aus oder Sie abgemeldet, läuft der Abgleich, sobald Sie zurück sind.
+{0} later	{0} später
+Create pair	Paar anlegen
+Files are moved out of here.	Dateien werden von hier weg verschoben.
+Copied from here. Nothing in it is changed.	Von hier wird kopiert. Darin wird nichts geändert.
+Made into an exact copy of the source.	Wird eine genaue Kopie der Quelle.
+Gets new and changed files. Nothing here is deleted.	Bekommt neue und geänderte Dateien. Hier wird nichts gelöscht.
+Files are moved to here.	Dateien werden hierher verschoben.
+Turn it on	Einschalten
+Live sync and drive notifications need KUDUSYNC running in the notification area (it starts with Windows and uses very little).	Live-Abgleich und Laufwerksbenachrichtigungen brauchen KUDUSYNC im Infobereich (es startet mit Windows und braucht sehr wenig).
+Give the pair a name.	Geben Sie dem Paar einen Namen.
+There's already a pair called "{0}".	Es gibt schon ein Paar namens „{0}“.
+Choose both folders ({0} and {1}).	Wählen Sie beide Ordner ({0} und {1}).
+The two folders are the same, or one is inside the other. Choose two separate folders.	Die beiden Ordner sind gleich, oder einer liegt im anderen. Wählen Sie zwei getrennte Ordner.
+The source folder {0} doesn't exist.	Der Quellordner {0} existiert nicht.
+Choose at least one day for the schedule.	Wählen Sie mindestens einen Tag für den Zeitplan.
+Enter the time like 21:00.	Geben Sie die Uhrzeit wie 21:00 ein.
+Choose the folder for replaced and deleted files, or untick that option.	Wählen Sie den Ordner für ersetzte und gelöschte Dateien, oder entfernen Sie den Haken bei dieser Option.
+{0} can't be reached right now. Does it need a user name and password?\n\nChoose Yes to sign in, or No to save the pair anyway (it'll be tried when the pair runs).	{0} ist gerade nicht erreichbar. Braucht es einen Benutzernamen und ein Passwort?\n\nWählen Sie Ja, um sich anzumelden, oder Nein, um das Paar trotzdem zu speichern (es wird versucht, wenn das Paar läuft).
+Choose the {0} folder	Den Ordner {0} wählen
+Sign in…	Anmelden…
+· uses your Windows login	· nutzt Ihre Windows-Anmeldung
+Change login…	Anmeldung ändern…
+That drive isn't connected.	Dieses Laufwerk ist nicht angeschlossen.
+· recognised even if its letter changes	· wird auch erkannt, wenn sich sein Buchstabe ändert
+· the folder will be created	· der Ordner wird angelegt
+{0} ran into a problem it couldn't get past, and has to close.	{0} ist auf ein Problem gestoßen, das es nicht lösen konnte, und muss sich schließen.
+Open KUDUSYNC	KUDUSYNC öffnen
+URL Protocol	URL Protocol
+Started	Gestartet
+Sync all pairs now	Jetzt alle Paare abgleichen
+Pause live sync	Live-Abgleich anhalten
+Stop running in the notification area	Nicht mehr im Infobereich ausführen
+KUDUSYNC tray	KUDUSYNC tray
+Alerts: {0} waiting ({1}), {2} new	Alerts: {0} waiting ({1}), {2} new
+Alerts: {0}	Alerts: {0}
+KUDUSYNC · {0}	KUDUSYNC · {0}
+KUDUSYNC · {0} backups need looking at	KUDUSYNC · {0} Sicherungen müssen angesehen werden
+Resume live sync	Live-Abgleich fortsetzen
+KUDUSYNC · live sync paused	KUDUSYNC · Live-Abgleich angehalten
+KUDUSYNC · live sync on for {0}	KUDUSYNC · Live-Abgleich an für {0}
+Watching {0} live pair(s): {1}	Watching {0} live pair(s): {1}
+Live sync: {0}	Live sync: {0}
+Live sync finished: {0}: {1} · {2}	Live sync finished: {0}: {1} · {2}
+{0} synced	{0} abgeglichen
+{0} had problems	{0} hatte Probleme
+Drive removed: {0}	Drive removed: {0}
+Drive arrived: {0} [{1}]: {2} pair(s) can sync: {3}	Drive arrived: {0} [{1}]: {2} pair(s) can sync: {3}
+{0} is connected	{0} ist angeschlossen
+Click to sync {0}.	Klicken, um {0} abzugleichen.
+Can't watch {0}: {1}	Can't watch {0}: {1}
+No folder chosen	Kein Ordner gewählt
+Earlier versions · {0}	Frühere Versionen · {0}
+Earlier versions of {0}	Frühere Versionen von {0}
+Find a file	Eine Datei finden
+Choose a folder...	Einen Ordner wählen...
+Choose a new, empty folder for the copy	Einen neuen, leeren Ordner für die Kopie wählen
+Make the copy	Die Kopie erstellen
+Which sync	Welcher Abgleich
+The backup as it was	Die Sicherung, wie sie war
+Makes a copy of the whole backup as it was just before a sync, in a new folder. The backup itself isn't changed. Files added since then (and never replaced) are in the copy too, as they are now.	Erstellt in einem neuen Ordner eine Kopie der ganzen Sicherung, wie sie kurz vor einem Abgleich war. Die Sicherung selbst wird nicht verändert. Dateien, die seitdem dazukamen (und nie ersetzt wurden), sind in der Kopie auch dabei, so wie sie jetzt sind.
+{0} Earlier versions can be seen when it's there.	{0} Frühere Versionen lassen sich sehen, wenn es da ist.
+Reading the kept versions...	Die aufbewahrten Versionen werden gelesen...
+This pair doesn't keep the files a sync replaces or deletes, so there are no earlier versions. You can change that with Edit.	Dieses Paar bewahrt die Dateien, die ein Abgleich ersetzt oder löscht, nicht auf, daher gibt es keine früheren Versionen. Mit Bearbeiten können Sie das ändern.
+No earlier versions yet. When a sync replaces or deletes a file, the old one is kept here ({0}).	Noch keine früheren Versionen. Wenn ein Abgleich eine Datei ersetzt oder löscht, wird die alte hier aufbewahrt ({0}).
+{0} of {1} ({2}), from {3}	{0} von {1} ({2}), vom {3}
+earlier version	frühere Version
+1 file deleted since	1 Datei seitdem gelöscht
+{0} files deleted since	{0} Dateien seitdem gelöscht
+Just before the sync on {0}	Kurz vor dem Abgleich am {0}
+No file has those words.	Keine Datei enthält diese Wörter.
+(top folder)	(oberster Ordner)
+· not in the backup now (deleted)	· jetzt nicht in der Sicherung (gelöscht)
+Until {0}	Bis {0}
+{0} · last changed {1}	{0} · zuletzt geändert {1}
+Open a copy to look at it	Eine Kopie öffnen, um sie anzusehen
+Put back	Zurücklegen
+Put this version back in its usual place	Diese Version an ihren gewohnten Platz zurücklegen
+Show in its folder	Im Ordner zeigen
+KUDUSYNC versions	KUDUSYNC versions
+It couldn't be opened: {0}	Konnte nicht geöffnet werden: {0}
+This pair is being synced right now. Try again when it's finished.	Dieses Paar wird gerade abgeglichen. Versuchen Sie es noch einmal, wenn es fertig ist.
+Put back the version of "{0}" from before {1}?\n\nThe file there now is kept with the earlier versions first, so you can go back to it.	Die Version von „{0}“ von vor {1} zurücklegen?\n\nDie Datei, die jetzt dort liegt, wird zuerst bei den früheren Versionen aufbewahrt, damit Sie zu ihr zurückkönnen.
+It couldn't be put back: {0}	Konnte nicht zurückgelegt werden: {0}
+Choose which sync first.	Wählen Sie zuerst den Abgleich.
+Working out what was there...	Es wird ermittelt, was da war...
+Copying: {0} of {1} files	Wird kopiert: {0} von {1} Dateien
+Done: {0} copied into {1}, as the backup was before the sync on {2}.{3}	Fertig: {0} nach {1} kopiert, so wie die Sicherung vor dem Abgleich am {2} war.{3}
+ {0} couldn't be copied (first: {1}).	{0} konnten nicht kopiert werden (zuerst: {1}).
+Stopped. The files copied so far are in the folder.	Gestoppt. Die bisher kopierten Dateien sind im Ordner.
+{0} file	{0} Datei
+{0} files	{0} Dateien
+{0} conflict	{0} Konflikt
+{0} conflicts	{0} Konflikte
+{0} link	{0} Verknüpfung
+{0} links	{0} Verknüpfungen
+{0} item	{0} Element
+{0} items	{0} Elemente
+{0} pair	{0} Paar
+{0} pairs	{0} Paare
+{0} step	{0} Schritt
+{0} steps	{0} Schritte
+{0} earlier version	{0} frühere Version
+{0} earlier versions	{0} frühere Versionen
+{0} sync	{0} Abgleich
+{0} syncs	{0} Abgleiche
+{0} version	{0} Version
+{0} versions	{0} Versionen

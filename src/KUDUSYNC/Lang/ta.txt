@@ -1,0 +1,545 @@
+Error: {0}	பிழை: {0}
+Something went wrong:\n\n{0}	ஏதோ தவறு நடந்துவிட்டது:\n\n{0}
+"{0}" didn't back up	"{0}" காப்புப்பிரதி எடுக்கவில்லை
+"{0}" hasn't backed up for a while	"{0}" சில காலமாகக் காப்புப்பிரதி எடுக்கவில்லை
+"{0}" backed up, with problems	"{0}" காப்புப்பிரதி எடுத்தது, சிக்கல்களுடன்
+The scheduled backup on {0} didn't work: {1}	{0} அன்று திட்டமிட்ட காப்புப்பிரதி வேலை செய்யவில்லை: {1}
+Last backed up {0}. It should run: {1}.	கடைசியாகக் காப்புப்பிரதி எடுத்தது {0}. இது இயங்க வேண்டியது: {1}.
+It hasn't backed up since it was scheduled. It should run: {0}.	திட்டமிட்டதிலிருந்து காப்புப்பிரதி எடுக்கவில்லை. இது இயங்க வேண்டியது: {0}.
+The scheduled backup on {0} ran, but {1} couldn't be copied.	{0} அன்று திட்டமிட்ட காப்புப்பிரதி இயங்கியது, ஆனால் {1}-ஐ நகலெடுக்க முடியவில்லை.
+For example: {0}	எடுத்துக்காட்டாக: {0}
+see its history for what went wrong.	என்ன தவறு நடந்தது என்று அதன் வரலாற்றில் பார்க்கவும்.
+Its last try said: {0}	கடைசி முயற்சியில் சொன்னது: {0}
+{0}.tmp	{0}.tmp
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+{0}.damaged	{0}.damaged
+{0}.saving	{0}.saving
+Stopped.	நிறுத்தப்பட்டது.
+Not empty, so it was left in place	காலியாக இல்லை, எனவே அப்படியே விடப்பட்டது
+It's no longer there.	அது இனி இல்லை.
+A file called "{0}" is already there.	"{0}" என்ற கோப்பு ஏற்கனவே உள்ளது.
+Not enough free space in {0}.	{0}-இல் போதுமான காலியிடம் இல்லை.
+It changed while it was being copied. It'll be copied next time.	நகலெடுக்கும்போது அது மாறியது. அடுத்த முறை நகலெடுக்கப்படும்.
+The copy didn't match the original when it was read back (the drive may be failing). It'll be tried again next time.	மீண்டும் படித்தபோது நகல் மூலத்துடன் பொருந்தவில்லை (இயக்ககம் பழுதடைந்து வரலாம்). அடுத்த முறை மீண்டும் முயற்சிக்கப்படும்.
+Copied, but couldn't be removed from the source: {0}	நகலெடுக்கப்பட்டது, ஆனால் மூலத்திலிருந்து அகற்ற முடியவில்லை: {0}
+There's a file called "{0}" where a folder is needed.	கோப்புறை தேவைப்படும் இடத்தில் "{0}" என்ற கோப்பு உள்ளது.
+not enough space	போதுமான இடம் இல்லை
+In use by another program. It'll be tried again next time.	மற்றொரு நிரலால் பயன்பாட்டில் உள்ளது. அடுத்த முறை மீண்டும் முயற்சிக்கப்படும்.
+Access denied (it may be read-only, or need permissions you don't have).	அணுகல் மறுக்கப்பட்டது (அது படிக்க மட்டும் ஆக இருக்கலாம், அல்லது உங்களிடம் இல்லாத அனுமதிகள் தேவைப்படலாம்).
+The path is too long for that drive.	அந்த இயக்ககத்துக்குப் பாதை மிக நீளமானது.
+Copied	நகலெடுக்கப்பட்டது
+Updated	புதுப்பிக்கப்பட்டது
+Removed from the source	மூலத்திலிருந்து அகற்றப்பட்டது
+Deleted (kept as an old version)	நீக்கப்பட்டது (பழைய பதிப்பாக வைக்கப்பட்டது)
+Deleted	நீக்கப்பட்டது
+Renamed	பெயர் மாற்றப்பட்டது
+Created folder	கோப்புறை உருவாக்கப்பட்டது
+Removed folder	கோப்புறை அகற்றப்பட்டது
+FAILED  {0} in {1}: {2} — {3}	FAILED  {0} in {1}: {2} — {3}
+Left    {0} in {1} — {2}	Left    {0} in {1} — {2}
+{0} in {1}: {2}{3}	{0} in {1}: {2}{3}
+ ({0} bytes)	 ({0} bytes)
+System Volume Information	System Volume Information
+The folder itself	கோப்புறையே
+Folder not found: {0}	கோப்புறை கிடைக்கவில்லை: {0}
+Access is denied.	அணுகல் மறுக்கப்பட்டது.
+Folder 1	கோப்புறை 1
+Folder 2	கோப்புறை 2
+USB drive	USB இயக்ககம்
+Network drive	நெட்வொர்க் இயக்ககம்
+Disc	வட்டு
+Local disk	உள்ளூர் வட்டு
+No folder chosen.	கோப்புறை எதுவும் தேர்ந்தெடுக்கப்படவில்லை.
+Drive {0} isn't connected.	இயக்ககம் {0} இணைக்கப்படவில்லை.
+The drive	இயக்ககம்
+{0} (was {1}) isn't connected. {2} is now a different drive, so KUDUSYNC won't use it. If you formatted or replaced the drive, edit the pair and choose the folder again.	{0} (முன்பு {1}) இணைக்கப்படவில்லை. {2} இப்போது வேறு இயக்ககம், எனவே KUDUSYNC அதைப் பயன்படுத்தாது. இயக்ககத்தை வடிவமைத்திருந்தால் அல்லது மாற்றியிருந்தால், இணையைத் திருத்திக் கோப்புறையை மீண்டும் தேர்ந்தெடுக்கவும்.
+{0} ({1}) isn't connected.	{0} ({1}) இணைக்கப்படவில்லை.
+Not chosen	தேர்ந்தெடுக்கப்படவில்லை
+Network share {0}	நெட்வொர்க் பகிர்வு {0}
+Drive {0}	இயக்ககம் {0}
+~$*; *.tmp; Thumbs.db	~$*; *.tmp; Thumbs.db
+Every day at {0}	ஒவ்வொரு நாளும் {0} மணிக்கு
+{0} at {1}	{0} {1} மணிக்கு
+Every hour	ஒவ்வொரு மணி நேரமும்
+Every {0} hours	ஒவ்வொரு {0} மணி நேரத்துக்கும்
+When you sign in to Windows	நீங்கள் Windows-இல் உள்நுழையும்போது
+Only when you run it	நீங்கள் இயக்கும்போது மட்டும்
+Sun	ஞா
+Mon	தி
+Tue	செ
+Wed	பு
+Thu	வி
+Fri	வெ
+Sat	ச
+Every day	ஒவ்வொரு நாளும்
+Weekdays	வார நாட்கள்
+Weekends	வார இறுதி
+No days	நாட்கள் இல்லை
+Source	மூலம்
+Destination	இலக்கிடம்
+Mirror	பிரதிபலி
+Update	புதுப்பி
+Two-way sync	இருவழி ஒத்திசைவு
+Move	நகர்த்து
+The destination becomes an exact copy of the source. Files removed from the source are removed from the destination too.	இலக்கிடம் மூலத்தின் சரியான நகலாகும். மூலத்திலிருந்து அகற்றப்படும் கோப்புகள் இலக்கிடத்திலிருந்தும் அகற்றப்படும்.
+New and changed files are copied to the destination. Nothing is ever deleted there.	புதிய மற்றும் மாறிய கோப்புகள் இலக்கிடத்துக்கு நகலெடுக்கப்படும். அங்கே எதுவும் ஒருபோதும் நீக்கப்படாது.
+Changes on either side are copied to the other, deletions included. If a file changed on both sides, both copies are kept.	ஒரு பக்கத்தின் மாற்றங்கள் மறுபக்கத்துக்கு நகலெடுக்கப்படும், நீக்கங்கள் உட்பட. ஒரு கோப்பு இரு பக்கங்களிலும் மாறியிருந்தால், இரண்டு நகல்களும் வைக்கப்படும்.
+Files are copied to the destination and then removed from the source.	கோப்புகள் இலக்கிடத்துக்கு நகலெடுக்கப்பட்டு, பின்னர் மூலத்திலிருந்து அகற்றப்படும்.
+Not kept (deleted permanently)	வைக்கப்படாது (நிரந்தரமாக நீக்கப்படும்)
+Kept forever	என்றென்றும் வைக்கப்படும்
+Kept for 1 day	1 நாள் வைக்கப்படும்
+Kept for {0} days	{0} நாட்கள் வைக்கப்படும்
+KUDUSYNC login for {0}	KUDUSYNC login for {0}
+This isn't a network path.	இது நெட்வொர்க் பாதை அல்ல.
+Couldn't sign in to {0}: {1}. Edit the pair to update the login.	{0}-இல் உள்நுழைய முடியவில்லை: {1}. உள்நுழைவைப் புதுப்பிக்க இணையைத் திருத்தவும்.
+Couldn't connect to {0}: {1}.	{0}-உடன் இணைக்க முடியவில்லை: {1}.
+Couldn't reach {0}. Check that it's switched on and connected to the network (if it needs a login, edit the pair and sign in).	{0}-ஐ அணுக முடியவில்லை. அது இயக்கத்தில் இருக்கிறதா, நெட்வொர்க்குடன் இணைக்கப்பட்டுள்ளதா என்று சரிபார்க்கவும் (உள்நுழைவு தேவைப்பட்டால், இணையைத் திருத்தி உள்நுழையவும்).
+Couldn't reach {0}.	{0}-ஐ அணுக முடியவில்லை.
+This isn't a .NET binary-serialized file.	This isn't a .NET binary-serialized file.
+Unsupported serialization format version.	Unsupported serialization format version.
+The file nests its data too deeply.	The file nests its data too deeply.
+Unknown class reference.	Unknown class reference.
+Unsupported array shape.	Unsupported array shape.
+Array too large.	Array too large.
+Unsupported record type {0}.	Unsupported record type {0}.
+The file ended too early.	The file ended too early.
+The file is damaged.	The file is damaged.
+Too many members.	Too many members.
+Unsupported value type {0}.	Unsupported value type {0}.
+_KUDUSYNC History	_KUDUSYNC History
+Pair	இணை
+New folder	புதிய கோப்புறை
+Name's capitalisation changed	பெயரின் பெரிய/சிறிய எழுத்துகள் மாறின
+Same size and time, but different contents	ஒரே அளவு, நேரம், ஆனால் வேறு உள்ளடக்கம்
+Different from the source (the destination's copy is newer)	மூலத்திலிருந்து வேறுபட்டது (இலக்கிடத்தின் நகல் புதியது)
+Changed	மாற்றப்பட்டது
+Not in the source	மூலத்தில் இல்லை
+Renamed or moved in the source	மூலத்தில் பெயர் மாற்றப்பட்டது அல்லது நகர்த்தப்பட்டது
+New	புதியது
+Its files were moved	அதன் கோப்புகள் நகர்த்தப்பட்டன
+Moved	நகர்த்தப்பட்டது
+Already in the destination	ஏற்கனவே இலக்கிடத்தில் உள்ளது
+Moved (replaces the destination's copy)	நகர்த்தப்பட்டது (இலக்கிடத்தின் நகலை மாற்றும்)
+Deleted in {0}	{0}-இல் நீக்கப்பட்டது
+Changed in {0}	{0}-இல் மாற்றப்பட்டது
+Changed in {0} after it was deleted in {1}: the change is kept	{1}-இல் நீக்கப்பட்ட பிறகு {0}-இல் மாற்றப்பட்டது: மாற்றம் வைக்கப்படும்
+New in {0}	{0}-இல் புதியது
+Different files with the same name on both sides	இரு பக்கங்களிலும் ஒரே பெயருடன் வெவ்வேறு கோப்புகள்
+Changed on both sides	இரு பக்கங்களிலும் மாற்றப்பட்டது
+{2}: the older copy (in {0}) is kept as "{1}"	{2}: பழைய நகல் ({0}-இல்) "{1}" ஆக வைக்கப்படும்
+{0}: the newer copy keeps the name	{0}: புதிய நகல் பெயரை வைத்துக்கொள்ளும்
+{0}: the older copy, kept on both sides	{0}: பழைய நகல், இரு பக்கங்களிலும் வைக்கப்படும்
+Renamed or moved in {0}	{0}-இல் பெயர் மாற்றப்பட்டது அல்லது நகர்த்தப்பட்டது
+{0} (conflict {1}{2}){3}	{0} (முரண்பாடு {1}{2}){3}
+Didn't run	இயங்கவில்லை
+{0} moved	{0} நகர்த்தப்பட்டது
+{0} copied	{0} நகலெடுக்கப்பட்டது
+{0} updated	{0} புதுப்பிக்கப்பட்டது
+{0} renamed	{0} பெயர் மாற்றப்பட்டது
+{0} deleted	{0} நீக்கப்பட்டது
+{0} (both kept)	{0} (இரண்டும் வைக்கப்பட்டன)
+{0} couldn't be done	{0} செய்ய முடியவில்லை
+Already in step, nothing to do	ஏற்கனவே ஒத்துள்ளது, செய்ய எதுவுமில்லை
+Stopped: {0}	நிறுத்தப்பட்டது: {0}
+Done	முடிந்தது
+Done, with problems	முடிந்தது, சிக்கல்களுடன்
+Failed	தோல்வியடைந்தது
+Stopped	நிறுத்தப்பட்டது
+Skipped	தவிர்க்கப்பட்டது
+{0} {1}.txt	{0} {1}.txt
+KUDUSYNC {0} · {1}	KUDUSYNC {0} · {1}
+Mode:        {0}	Mode:        {0}
+Started by:  {0}	Started by:  {0}
+Started:     {0}	Started:     {0}
+Finished:    {0}	Finished:    {0}
+Result:      {0} · {1}	Result:      {0} · {1}
+Note: {0}	Note: {0}
+You	நீங்கள்
+Schedule	திட்டமிடு
+Live sync	நேரடி ஒத்திசைவு
+Drive plugged in	இயக்ககம் இணைக்கப்பட்டது
+Right-click menu	வலது கிளிக் மெனு
+Paused for safety: {0} Open KUDUSYNC and run it yourself if this is right.	பாதுகாப்புக்காக இடைநிறுத்தப்பட்டது: {0} இது சரியானது என்றால் KUDUSYNC-ஐத் திறந்து நீங்களே இயக்கவும்.
+KUDUSYNC -	KUDUSYNC -
+Sunday	ஞாயிறு
+Monday	திங்கள்
+Tuesday	செவ்வாய்
+Wednesday	புதன்
+Thursday	வியாழன்
+Friday	வெள்ளி
+Saturday	சனி
+This pair has no schedule.	இந்த இணைக்கு அட்டவணை இல்லை.
+Runs the KUDUSYNC pair "{0}" ({1}).	KUDUSYNC இணை "{0}" ({1})-ஐ இயக்குகிறது.
+{0}.xml	{0}.xml
+Windows Task Scheduler said: {0}	Windows பணி அட்டவணைப்படுத்தி சொன்னது: {0}
+Task Scheduler is only on Windows.	பணி அட்டவணைப்படுத்தி Windows-இல் மட்டுமே உள்ளது.
+Task Scheduler didn't respond.	பணி அட்டவணைப்படுத்தி பதிலளிக்கவில்லை.
+"{0}" is already running.	"{0}" ஏற்கனவே இயங்குகிறது.
+The two folders are the same, or one is inside the other ({0} and {1}). Edit the pair to choose different folders.	இரண்டு கோப்புறைகளும் ஒன்றே, அல்லது ஒன்று மற்றொன்றுக்குள் உள்ளது ({0} மற்றும் {1}). வேறு கோப்புறைகளைத் தேர்ந்தெடுக்க இணையைத் திருத்தவும்.
+The source folder {0} wasn't found.	மூலக் கோப்புறை {0} கிடைக்கவில்லை.
+The folder {0} wasn't found. (It was there at the last sync, so KUDUSYNC won't treat everything in it as deleted.)	கோப்புறை {0} கிடைக்கவில்லை. (கடந்த ஒத்திசைவில் அது இருந்தது, எனவே அதிலுள்ள அனைத்தையும் KUDUSYNC நீக்கப்பட்டதாகக் கருதாது.)
+Couldn't compare the contents of {0}: {1}	{0}-இன் உள்ளடக்கத்தை ஒப்பிட முடியவில்லை: {1}
+{0}: couldn't read {1}. Nothing in that folder was changed.	{0}: {1}-ஐப் படிக்க முடியவில்லை. அந்தக் கோப்புறையில் எதுவும் மாற்றப்படவில்லை.
+{0}: {1} to other folders skipped.	{0}: மற்ற கோப்புறைகளுக்கான {1} தவிர்க்கப்பட்டது.
+{0} left alone because a file on one side has the same name as a folder on the other: {1}	ஒரு பக்கத்திலுள்ள கோப்புக்கும் மறுபக்கத்திலுள்ள கோப்புறைக்கும் ஒரே பெயர் என்பதால் {0} தொடப்படவில்லை: {1}
+The {0} folder is empty, so this would delete all {1} in the {2}. If the folder was emptied by mistake, or a drive isn't working, don't go ahead.	{0} கோப்புறை காலியாக உள்ளது, எனவே இது {2}-இல் உள்ள அனைத்து {1}-ஐயும் நீக்கும். கோப்புறை தவறுதலாகக் காலியாக்கப்பட்டிருந்தால், அல்லது ஒரு இயக்ககம் வேலை செய்யவில்லை என்றால், தொடர வேண்டாம்.
+This would delete {0}, more than half of the {1} in the {2}.	இது {0}-ஐ நீக்கும், {2}-இல் உள்ள {1}-இல் பாதிக்கும் மேல்.
+The {0} needs {1} but only has {2} free. Files that don't fit will be skipped.	{0}-க்கு {1} தேவை, ஆனால் {2} மட்டுமே காலியாக உள்ளது. பொருந்தாத கோப்புகள் தவிர்க்கப்படும்.
+Couldn't save the record of this sync: {0}	இந்த ஒத்திசைவின் பதிவைச் சேமிக்க முடியவில்லை: {0}
+{0}.lock	{0}.lock
+Theme	தோற்றம்
+Notify	அறிவி
+Sync with KUDUSYNC	KUDUSYNC மூலம் ஒத்திசை
+Back up this folder with KUDUSYNC…	இந்தக் கோப்புறையை KUDUSYNC மூலம் காப்புப்பிரதி எடு…
+"{0}" --tray	"{0}" --tray
+Echo	Echo
+Contribute	Contribute
+Synchronize	Synchronize
+Microsoft	Microsoft
+This file isn't SyncToy settings that can be read.	இந்தக் கோப்பு படிக்கக்கூடிய SyncToy அமைப்புகள் அல்ல.
+SyncToy pair	SyncToy இணை
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+Choose a folder for the copy.	நகலுக்கு ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Choose a folder outside the backup, so the copy and the backup stay apart.	நகலும் காப்புப்பிரதியும் தனித்தனியாக இருக்க, காப்புப்பிரதிக்கு வெளியே ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Choose a folder outside the kept versions.	வைக்கப்பட்ட பதிப்புகளுக்கு வெளியே ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Choose an empty folder (or a new one), so nothing in it is mixed up or replaced.	அதில் எதுவும் கலக்கவோ மாற்றப்படவோ கூடாது என்பதால் ஒரு காலியான (அல்லது புதிய) கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Save	சேமி
+Cancel	ரத்துசெய்
+KUDUSYNC	KUDUSYNC
+Folder pairs	கோப்புறை இணைகள்
+Import from SyncToy	SyncToy-இலிருந்து இறக்கு
+History	வரலாறு
+Settings	அமைப்புகள்
+About	பற்றி
+A sync is still running. Stop it and close KUDUSYNC?	ஒரு ஒத்திசைவு இன்னும் இயங்குகிறது. அதை நிறுத்தி KUDUSYNC-ஐ மூடவா?
+Back up now	இப்போதே காப்புப்பிரதி எடு
+Run it again	மீண்டும் இயக்கு
+What happened	என்ன நடந்தது
+Put away	ஒதுக்கி வை
+…and {0} more backups to look at.	…மற்றும் பார்க்க வேண்டிய இன்னும் {0} காப்புப்பிரதிகள்.
+KUDUSYNC {0} is available	KUDUSYNC {0} கிடைக்கிறது
+New pair	புதிய இணை
+ · next scheduled: {0}, {1}	· அடுத்த திட்டமிட்ட நேரம்: {0}, {1}
+Sync all	அனைத்தையும் ஒத்திசை
+Runs every pair that's included in "Sync all", one after another	"அனைத்தையும் ஒத்திசை"-இல் சேர்க்கப்பட்ட ஒவ்வொரு இணையையும் ஒன்றன்பின் ஒன்றாக இயக்கும்
+today	இன்று
+tomorrow	நாளை
+Not run yet	இன்னும் இயங்கவில்லை
+· Live	· நேரடி
+Keep your folders in step	உங்கள் கோப்புறைகளை ஒத்ததாக வைத்திருங்கள்
+Pick two folders (on this PC, a USB drive or a network share) and how to keep them in step: mirror, update, two-way sync or move. Run them when you like, on a schedule, or as files change.	இரண்டு கோப்புறைகளைத் தேர்ந்தெடுங்கள் (இந்த PC, USB இயக்ககம் அல்லது நெட்வொர்க் பகிர்வில்), அவற்றை எப்படி ஒத்ததாக வைப்பது என்றும்: பிரதிபலி, புதுப்பி, இருவழி ஒத்திசை அல்லது நகர்த்து. விரும்பும்போது, அட்டவணைப்படி, அல்லது கோப்புகள் மாறும்போது இயக்குங்கள்.
+Create a folder pair	ஒரு கோப்புறை இணையை உருவாக்கு
+No folder pairs yet	இன்னும் கோப்புறை இணைகள் இல்லை
+Edit	திருத்து
+More	மேலும்
+{0} · started by {1}	{0} · {1} தொடங்கியது
+Open the log	பதிவைத் திற
+Last run	கடைசி இயக்கம்
+ · next {0}	· அடுத்தது {0}
+Runs	இயக்கங்கள்
+On: syncs {0} after files change{1}	இயக்கத்தில்: கோப்புகள் மாறிய {0} பிறகு ஒத்திசைக்கும்{1}
+(needs KUDUSYNC in the notification area: see Settings)	(அறிவிப்புப் பகுதியில் KUDUSYNC தேவை: அமைப்புகளைப் பார்க்கவும்)
+Shows a notification when {0} is plugged in	{0} இணைக்கப்படும்போது அறிவிப்பைக் காட்டும்
+Files	கோப்புகள்
+Open	திற
+Open ({0})	திற ({0})
+Replaced and deleted files	மாற்றப்பட்ட மற்றும் நீக்கப்பட்ட கோப்புகள்
+every copy is checked against the original	ஒவ்வொரு நகலும் மூலத்துடன் சரிபார்க்கப்படும்
+files are compared by contents, not just size and date	கோப்புகள் அளவு, தேதியால் மட்டுமல்லாமல் உள்ளடக்கத்தாலும் ஒப்பிடப்படும்
+renamed files are renamed, not copied again	பெயர் மாற்றப்பட்ட கோப்புகள் மீண்டும் நகலெடுக்கப்படாமல் பெயர் மாற்றப்படும்
+not included in "Sync all"	"அனைத்தையும் ஒத்திசை"-இல் சேர்க்கப்படவில்லை
+Also	மேலும்
+Sync now	இப்போதே ஒத்திசை
+Preview	முன்னோட்டம்
+Earlier versions	முந்தைய பதிப்புகள்
+Running elsewhere right now (on a schedule or in the notification area)…	இப்போது வேறு இடத்தில் இயங்குகிறது (அட்டவணைப்படி அல்லது அறிவிப்புப் பகுதியில்)…
+{0} seconds	{0} வினாடிகள்
+a minute	ஒரு நிமிடம்
+{0} minutes	{0} நிமிடங்கள்
+Only {0}	{0} மட்டும்
+except {0}	{0} தவிர
+leaving out the folders {0}	{0} கோப்புறைகளை விட்டு
+skipping hidden files	மறைக்கப்பட்ட கோப்புகளைத் தவிர்த்து
+skipping system files	கணினிக் கோப்புகளைத் தவிர்த்து
+Not connected	இணைக்கப்படவில்லை
+Problem	சிக்கல்
+ · {0} free	· {0} காலி
+ · signed in as {0}	· {0} ஆக உள்நுழைந்துள்ளது
+The folder will be created when the pair runs.	இணை இயங்கும்போது கோப்புறை உருவாக்கப்படும்.
+Duplicate	நகல் உருவாக்கு
+Forget what was synced (start afresh)	ஒத்திசைத்ததை மறந்துவிடு (புதிதாகத் தொடங்கு)
+Delete pair	இணையை நீக்கு
+{0} backup	{0} காப்புப்பிரதி
+Drive {0} backup	இயக்ககம் {0} காப்புப்பிரதி
+The pair was saved, but its schedule couldn't be set up.\n\n{0}	இணை சேமிக்கப்பட்டது, ஆனால் அதன் அட்டவணையை அமைக்க முடியவில்லை.\n\n{0}
+{0} (copy)	{0} (நகல்)
+Forget what "{0}" last synced?\n\nThe next run is then treated as the first one: nothing is deleted, files that differ are kept on both sides, and renamed files are copied again.	"{0}" கடைசியாக ஒத்திசைத்ததை மறக்கவா?\n\nஅடுத்த இயக்கம் முதல் இயக்கமாகக் கருதப்படும்: எதுவும் நீக்கப்படாது, வேறுபடும் கோப்புகள் இரு பக்கங்களிலும் வைக்கப்படும், பெயர் மாற்றப்பட்ட கோப்புகள் மீண்டும் நகலெடுக்கப்படும்.
+Delete the pair "{0}"?\n\nNo files are deleted: both folders stay as they are.	"{0}" இணையை நீக்கவா?\n\nஎந்தக் கோப்பும் நீக்கப்படாது: இரண்டு கோப்புறைகளும் அப்படியே இருக்கும்.
+No folder pair uses {0} yet.\n\nCreate one to back it up?	இன்னும் எந்தக் கோப்புறை இணையும் {0}-ஐப் பயன்படுத்தவில்லை.\n\nஅதைக் காப்புப்பிரதி எடுக்க ஒன்றை உருவாக்கவா?
+Imported {0}. Check each one before running it: SyncToy's last-sync information can't be imported, so the first run of a two-way pair keeps both copies of files that differ.	{0} இறக்கப்பட்டது. இயக்கும் முன் ஒவ்வொன்றையும் சரிபார்க்கவும்: SyncToy-இன் கடைசி ஒத்திசைவுத் தகவலை இறக்க முடியாது, எனவே இருவழி இணையின் முதல் இயக்கம் வேறுபடும் கோப்புகளின் இரண்டு நகல்களையும் வைக்கும்.
+{0} of {1}	{1}-இல் {0}
+{0} looked at	{0} பார்க்கப்பட்டது
+"{0}" needs a look before it runs:\n\n{1}	"{0}" இயங்கும் முன் பார்க்க வேண்டும்:\n\n{1}
+{0}\n\nGo ahead anyway? (Choose No to see the preview instead.)	{0}\n\nஇருந்தாலும் தொடரவா? (அதற்குப் பதிலாக முன்னோட்டத்தைப் பார்க்க இல்லை என்பதைத் தேர்ந்தெடுக்கவும்.)
+Stopped before anything was changed.	எதுவும் மாற்றப்படும் முன் நிறுத்தப்பட்டது.
+Starting…	தொடங்குகிறது…
+Comparing	ஒப்பிடுகிறது
+Comparing · pair {0}	ஒப்பிடுகிறது · இணை {0}
+Looking at both folders. Nothing is changed yet.	இரண்டு கோப்புறைகளையும் பார்க்கிறது. இதுவரை எதுவும் மாற்றப்படவில்லை.
+Stop	நிறுத்து
+Preview · pair {0}	முன்னோட்டம் · இணை {0}
+to move	நகர்த்த வேண்டியவை
+new	புதியவை
+changed	மாறியவை
+renamed	பெயர் மாறியவை
+deleted (kept as old versions)	நீக்கப்பட்டவை (பழைய பதிப்புகளாக வைக்கப்படும்)
+deleted	நீக்கப்பட்டவை
+changed on both sides	இரு பக்கங்களிலும் மாறியவை
+already copied (removed from the source)	ஏற்கனவே நகலெடுக்கப்பட்டவை (மூலத்திலிருந்து அகற்றப்படும்)
+to copy	நகலெடுக்க வேண்டியவை
+All	அனைத்தும்
+Both changed	இரண்டும் மாறின
+Folders	கோப்புறைகள்
+Already in step	ஏற்கனவே ஒத்துள்ளது
+Both folders match. There's nothing to do.	இரண்டு கோப்புறைகளும் பொருந்துகின்றன. செய்ய எதுவுமில்லை.
+Move now	இப்போதே நகர்த்து
+Untick anything you don't want done this time. It'll be offered again next time.	இந்த முறை செய்ய விரும்பாதவற்றின் தேர்வை நீக்குங்கள். அடுத்த முறை மீண்டும் வழங்கப்படும்.
+Back	பின்செல்
+Showing the first {0}; all {1} will be done.	முதல் {0} காட்டப்படுகின்றன; அனைத்து {1}-உம் செய்யப்படும்.
+Untick to skip this time	இந்த முறை தவிர்க்கத் தேர்வை நீக்கவும்
+{0} · in {1}	{0} · {1}-இல்
+Keep both	இரண்டையும் வைத்திரு
+Copy (both kept)	நகலெடு (இரண்டும் வைக்கப்படும்)
+Move (replace)	நகர்த்து (மாற்றும்)
+Already copied	ஏற்கனவே நகலெடுக்கப்பட்டது
+Delete	நீக்கு
+Rename	பெயர் மாற்று
+Remove folder	கோப்புறையை அகற்று
+Moving	நகர்த்துகிறது
+Syncing	ஒத்திசைக்கிறது
+Syncing · pair {0}	ஒத்திசைக்கிறது · இணை {0}
+You can stop at any time: whatever is half-copied is cleaned up, and the rest happens next time.	எப்போது வேண்டுமானாலும் நிறுத்தலாம்: பாதி நகலெடுத்தவை சுத்தம் செய்யப்படும், மீதி அடுத்த முறை நடக்கும்.
+ · {0} of {1}	· {1}-இல் {0}
+ · about {0} left	· இன்னும் சுமார் {0}
+ · {0} couldn't be done	· {0} செய்ய முடியவில்லை
+…the log has the full list.	…முழுப் பட்டியல் பதிவில் உள்ளது.
+Open {0}	{0}-ஐத் திற
+All done.	அனைத்தும் முடிந்தது.
+Done. Anything that couldn't be done will be tried again next time.	முடிந்தது. செய்ய முடியாதவை அடுத்த முறை மீண்டும் முயற்சிக்கப்படும்.
+Log	பதிவு
+Nothing has run yet.	இதுவரை எதுவும் இயங்கவில்லை.
+Every run of every pair: from this window, on a schedule, by live sync or from a notification.	ஒவ்வொரு இணையின் ஒவ்வொரு இயக்கமும்: இந்தச் சாளரத்திலிருந்து, அட்டவணைப்படி, நேரடி ஒத்திசைவால் அல்லது அறிவிப்பிலிருந்து.
+Open the logs folder	பதிவுக் கோப்புறையைத் திற
+{0}: done, both copies kept of {1}	{0}: முடிந்தது, {1}-இன் இரண்டு நகல்களும் வைக்கப்பட்டன
+{0}: done	{0}: முடிந்தது
+{0}: done, with problems	{0}: முடிந்தது, சிக்கல்களுடன்
+{0}: didn't sync	{0}: ஒத்திசைக்கவில்லை
+{0}: stopped	{0}: நிறுத்தப்பட்டது
+{0}: paused	{0}: இடைநிறுத்தப்பட்டது
+Settings · KUDUSYNC	அமைப்புகள் · KUDUSYNC
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+In the background	பின்னணியில்
+Run KUDUSYNC in the notification area when Windows starts	Windows தொடங்கும்போது KUDUSYNC-ஐ அறிவிப்புப் பகுதியில் இயக்கு
+Needed for live sync and for notifications when a pair's drive is plugged in. Schedules work without it.	நேரடி ஒத்திசைவுக்கும், ஒரு இணையின் இயக்ககம் இணைக்கப்படும்போது அறிவிப்புகளுக்கும் தேவை. அட்டவணைகள் இது இல்லாமலும் இயங்கும்.
+After a scheduled or automatic sync, notify me	திட்டமிட்ட அல்லது தானியங்கு ஒத்திசைவுக்குப் பிறகு எனக்கு அறிவி
+Always	எப்போதும்
+Only about problems	சிக்கல்கள் பற்றி மட்டும்
+Never	ஒருபோதும் வேண்டாம்
+Live sync only speaks up about problems.	நேரடி ஒத்திசைவு சிக்கல்கள் பற்றி மட்டுமே சொல்லும்.
+Pause a scheduled or automatic sync that would delete more than half of the files	பாதிக்கும் மேற்பட்ட கோப்புகளை நீக்கக்கூடிய திட்டமிட்ட அல்லது தானியங்கு ஒத்திசைவை இடைநிறுத்து
+A sync that would empty a folder completely (for example when the source drive is blank) always waits for you.	ஒரு கோப்புறையை முழுவதுமாகக் காலியாக்கும் ஒத்திசைவு (எ.கா. மூல இயக்ககம் வெறுமையாக இருக்கும்போது) எப்போதும் உங்களுக்காகக் காத்திருக்கும்.
+File Explorer	File Explorer
+Add "Sync with KUDUSYNC" and "Back up this folder" to folders' right-click menu	கோப்புறைகளின் வலது கிளிக் மெனுவில் "KUDUSYNC மூலம் ஒத்திசை", "இந்தக் கோப்புறையைக் காப்புப்பிரதி எடு" சேர்
+For your Windows account only. On Windows 11 it's under "Show more options".	உங்கள் Windows கணக்குக்கு மட்டும். Windows 11-இல் இது "மேலும் விருப்பங்களைக் காட்டு" கீழ் இருக்கும்.
+Updates	புதுப்பிப்புகள்
+Check for a new KUDUSYNC version when it starts	தொடங்கும்போது புதிய KUDUSYNC பதிப்பைச் சரிபார்
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	சமீபத்திய பதிப்பு எண்ணை மட்டுமே GitHub-இடம் கேட்கிறது. கேட்காமல் எதுவும் பதிவிறக்கப்படாது.
+About KUDUSYNC	KUDUSYNC பற்றி
+Close	மூடு
+Version {0} · Keep folders in step	பதிப்பு {0} · கோப்புறைகளை ஒத்ததாக வைத்திருங்கள்
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+MIT · free and open source	MIT · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Your data	உங்கள் தரவு
+Kept next to the program (portable)	நிரலுக்கு அருகில் வைக்கப்படுகிறது (portable)
+Pairs and logs are kept on this PC only	இணைகளும் பதிவுகளும் இந்த PC-யில் மட்டும் வைக்கப்படுகின்றன
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+KUDUSYNC never deletes a file without keeping a copy first, unless you tell a pair not to. Replaced and deleted files go to a "_KUDUSYNC History" folder and are cleaned up after the number of days you choose.	ஒரு இணைக்கு வேண்டாம் என்று சொல்லாதவரை, முதலில் நகலை வைக்காமல் KUDUSYNC எந்தக் கோப்பையும் நீக்காது. மாற்றப்பட்ட மற்றும் நீக்கப்பட்ட கோப்புகள் "_KUDUSYNC History" கோப்புறைக்குச் செல்லும், நீங்கள் தேர்ந்தெடுக்கும் நாட்களுக்குப் பிறகு சுத்தம் செய்யப்படும்.
+Check for updates	புதுப்பிப்புகளைச் சரிபார்
+Couldn't find any published version yet.	இன்னும் வெளியிடப்பட்ட பதிப்பு எதுவும் கிடைக்கவில்லை.
+KUDUSYNC {0} is available. Open the download page?	KUDUSYNC {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+Import from SyncToy · KUDUSYNC	SyncToy-இலிருந்து இறக்கு · KUDUSYNC
+These folder pairs were found in SyncToy's settings. Echo becomes Mirror, Contribute becomes Update, and Synchronize becomes Two-way sync.	இந்தக் கோப்புறை இணைகள் SyncToy அமைப்புகளில் கிடைத்தன. Echo பிரதிபலி ஆகும், Contribute புதுப்பி ஆகும், Synchronize இருவழி ஒத்திசைவு ஆகும்.
+Already in KUDUSYNC	ஏற்கனவே KUDUSYNC-இல் உள்ளது
+SyncToy's settings couldn't be read: {0}	SyncToy அமைப்புகளைப் படிக்க முடியவில்லை: {0}
+No folder pairs were found in SyncToy's settings.	SyncToy அமைப்புகளில் கோப்புறை இணைகள் எதுவும் கிடைக்கவில்லை.
+Import	இறக்கு
+Sign in to {0}	{0}-இல் உள்நுழை
+Saved in Windows Credential Manager for your account, so scheduled syncs can sign in too. KUDUSYNC never stores it itself.	உங்கள் கணக்குக்காக Windows Credential Manager-இல் சேமிக்கப்படும், எனவே திட்டமிட்ட ஒத்திசைவுகளும் உள்நுழைய முடியும். KUDUSYNC அதைத் தானே ஒருபோதும் சேமிக்காது.
+User name (like NAS\\azeem or azeem@example.com)	பயனர் பெயர் (NAS\\azeem அல்லது azeem@example.com போல)
+Password	கடவுச்சொல்
+Test and save	சோதித்துச் சேமி
+Sign in · KUDUSYNC	உள்நுழை · KUDUSYNC
+Checking…	சரிபார்க்கிறது…
+Couldn't sign in: {0}	உள்நுழைய முடியவில்லை: {0}
+Keep for 7 days	7 நாட்கள் வை
+Keep for 30 days	30 நாட்கள் வை
+Keep for 90 days	90 நாட்கள் வை
+Keep for a year	ஒரு வருடம் வை
+Keep forever	என்றென்றும் வை
+Don't keep them (delete permanently)	வைக்க வேண்டாம் (நிரந்தரமாக நீக்கு)
+Only when I run it	நான் இயக்கும்போது மட்டும்
+On certain days	குறிப்பிட்ட நாட்களில்
+Every few hours	சில மணி நேரத்துக்கு ஒருமுறை
+When I sign in to Windows	நான் Windows-இல் உள்நுழையும்போது
+Skip hidden files and folders	மறைக்கப்பட்ட கோப்புகளையும் கோப்புறைகளையும் தவிர்
+Skip Windows system files	Windows கணினிக் கோப்புகளைத் தவிர்
+Keep them in a folder of my choice	நான் தேர்ந்தெடுக்கும் கோப்புறையில் வை
+Check every copy against the original (slower, catches failing drives)	ஒவ்வொரு நகலையும் மூலத்துடன் சரிபார் (மெதுவானது, பழுதடையும் இயக்ககங்களைக் கண்டுபிடிக்கும்)
+Compare file contents too, to catch changes that keep the same size and date (slower: reads the files on both sides)	அதே அளவு, தேதியுடன் நடக்கும் மாற்றங்களைக் கண்டுபிடிக்கக் கோப்பு உள்ளடக்கத்தையும் ஒப்பிடு (மெதுவானது: இரு பக்கக் கோப்புகளையும் படிக்கும்)
+When a file is renamed or moved, rename it on the other side instead of copying it again	ஒரு கோப்பின் பெயர் மாற்றப்பட்டால் அல்லது நகர்த்தப்பட்டால், மீண்டும் நகலெடுக்காமல் மறுபக்கத்தில் பெயர் மாற்று
+Live sync: sync a short while after files change	நேரடி ஒத்திசைவு: கோப்புகள் மாறிய சிறிது நேரத்தில் ஒத்திசை
+Show a notification when the drive is plugged in	இயக்ககம் இணைக்கப்படும்போது அறிவிப்பைக் காட்டு
+Include in "Sync all"	"அனைத்தையும் ஒத்திசை"-இல் சேர்
+New folder pair	புதிய கோப்புறை இணை
+Edit {0}	{0}-ஐத் திருத்து
+{0} · KUDUSYNC	{0} · KUDUSYNC
+Edit folder pair	கோப்புறை இணையைத் திருத்து
+Name	பெயர்
+What to do	என்ன செய்வது
+Which files	எந்தக் கோப்புகள்
+Include files matching (separate with ;)	இவற்றுக்குப் பொருந்தும் கோப்புகளைச் சேர் (; ஆல் பிரிக்கவும்)
+Leave out files matching	இவற்றுக்குப் பொருந்தும் கோப்புகளை விட்டுவிடு
+Files that are left out are never copied or deleted, on either side.	விட்டுவிடப்பட்ட கோப்புகள் எந்தப் பக்கத்திலும் நகலெடுக்கப்படவோ நீக்கப்படவோ மாட்டாது.
+Files a sync replaces or deletes are moved to a "_KUDUSYNC History" folder on that drive first, so a mistake can be undone.	ஒத்திசைவு மாற்றும் அல்லது நீக்கும் கோப்புகள் முதலில் அந்த இயக்ககத்திலுள்ள "_KUDUSYNC History" கோப்புறைக்கு நகர்த்தப்படும், எனவே தவறைச் சரிசெய்யலாம்.
+{0} days	{0} நாட்கள்
+Browse…	உலாவு…
+Choose where to keep replaced and deleted files	மாற்றப்பட்ட மற்றும் நீக்கப்பட்ட கோப்புகளை எங்கே வைப்பது என்று தேர்ந்தெடு
+Checks	சரிபார்ப்புகள்
+Running automatically	தானாக இயக்குதல்
+at	நேரம்
+Schedules use Windows Task Scheduler, so they run even when KUDUSYNC is closed. They run while you're signed in to Windows (a locked screen is fine). If the PC was off or you were signed out, the sync runs as soon as you're back.	அட்டவணைகள் Windows பணி அட்டவணைப்படுத்தியைப் பயன்படுத்துகின்றன, எனவே KUDUSYNC மூடப்பட்டிருந்தாலும் இயங்கும். நீங்கள் Windows-இல் உள்நுழைந்திருக்கும்போது இயங்கும் (பூட்டிய திரை பரவாயில்லை). PC அணைக்கப்பட்டிருந்தாலோ நீங்கள் வெளியேறியிருந்தாலோ, நீங்கள் திரும்பியதும் ஒத்திசைவு இயங்கும்.
+{0} later	{0} பிறகு
+Create pair	இணையை உருவாக்கு
+Files are moved out of here.	கோப்புகள் இங்கிருந்து நகர்த்தப்படும்.
+Copied from here. Nothing in it is changed.	இங்கிருந்து நகலெடுக்கப்படும். இதில் எதுவும் மாற்றப்படாது.
+Made into an exact copy of the source.	மூலத்தின் சரியான நகலாக்கப்படும்.
+Gets new and changed files. Nothing here is deleted.	புதிய மற்றும் மாறிய கோப்புகளைப் பெறும். இங்கே எதுவும் நீக்கப்படாது.
+Files are moved to here.	கோப்புகள் இங்கே நகர்த்தப்படும்.
+Turn it on	இயக்கு
+Live sync and drive notifications need KUDUSYNC running in the notification area (it starts with Windows and uses very little).	நேரடி ஒத்திசைவுக்கும் இயக்கக அறிவிப்புகளுக்கும் KUDUSYNC அறிவிப்புப் பகுதியில் இயங்க வேண்டும் (அது Windows-உடன் தொடங்கும், மிகக் குறைவாகவே பயன்படுத்தும்).
+Give the pair a name.	இணைக்கு ஒரு பெயர் கொடுங்கள்.
+There's already a pair called "{0}".	"{0}" என்ற இணை ஏற்கனவே உள்ளது.
+Choose both folders ({0} and {1}).	இரண்டு கோப்புறைகளையும் தேர்ந்தெடுக்கவும் ({0} மற்றும் {1}).
+The two folders are the same, or one is inside the other. Choose two separate folders.	இரண்டு கோப்புறைகளும் ஒன்றே, அல்லது ஒன்று மற்றொன்றுக்குள் உள்ளது. இரண்டு தனித்தனிக் கோப்புறைகளைத் தேர்ந்தெடுக்கவும்.
+The source folder {0} doesn't exist.	மூலக் கோப்புறை {0} இல்லை.
+Choose at least one day for the schedule.	அட்டவணைக்குக் குறைந்தது ஒரு நாளைத் தேர்ந்தெடுக்கவும்.
+Enter the time like 21:00.	21:00 போல நேரத்தை உள்ளிடவும்.
+Choose the folder for replaced and deleted files, or untick that option.	மாற்றப்பட்ட மற்றும் நீக்கப்பட்ட கோப்புகளுக்கான கோப்புறையைத் தேர்ந்தெடுக்கவும், அல்லது அந்த விருப்பத்தின் தேர்வை நீக்கவும்.
+{0} can't be reached right now. Does it need a user name and password?\n\nChoose Yes to sign in, or No to save the pair anyway (it'll be tried when the pair runs).	இப்போது {0}-ஐ அணுக முடியவில்லை. அதற்குப் பயனர் பெயரும் கடவுச்சொல்லும் தேவையா?\n\nஉள்நுழைய ஆம் என்பதையோ, இருந்தாலும் இணையைச் சேமிக்க இல்லை என்பதையோ தேர்ந்தெடுக்கவும் (இணை இயங்கும்போது முயற்சிக்கப்படும்).
+Choose the {0} folder	{0} கோப்புறையைத் தேர்ந்தெடு
+Sign in…	உள்நுழை…
+· uses your Windows login	· உங்கள் Windows உள்நுழைவைப் பயன்படுத்துகிறது
+Change login…	உள்நுழைவை மாற்று…
+That drive isn't connected.	அந்த இயக்ககம் இணைக்கப்படவில்லை.
+· recognised even if its letter changes	· அதன் எழுத்து மாறினாலும் அடையாளம் காணப்படும்
+· the folder will be created	· கோப்புறை உருவாக்கப்படும்
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+Open KUDUSYNC	KUDUSYNC-ஐத் திற
+URL Protocol	URL Protocol
+Started	தொடங்கியது
+Sync all pairs now	இப்போதே அனைத்து இணைகளையும் ஒத்திசை
+Pause live sync	நேரடி ஒத்திசைவை இடைநிறுத்து
+Stop running in the notification area	அறிவிப்புப் பகுதியில் இயங்குவதை நிறுத்து
+KUDUSYNC tray	KUDUSYNC tray
+Alerts: {0} waiting ({1}), {2} new	Alerts: {0} waiting ({1}), {2} new
+Alerts: {0}	Alerts: {0}
+KUDUSYNC · {0}	KUDUSYNC · {0}
+KUDUSYNC · {0} backups need looking at	KUDUSYNC · {0} காப்புப்பிரதிகளைப் பார்க்க வேண்டும்
+Resume live sync	நேரடி ஒத்திசைவைத் தொடர்
+KUDUSYNC · live sync paused	KUDUSYNC · நேரடி ஒத்திசைவு இடைநிறுத்தப்பட்டது
+KUDUSYNC · live sync on for {0}	KUDUSYNC · {0}-க்கு நேரடி ஒத்திசைவு இயக்கத்தில்
+Watching {0} live pair(s): {1}	Watching {0} live pair(s): {1}
+Live sync: {0}	Live sync: {0}
+Live sync finished: {0}: {1} · {2}	Live sync finished: {0}: {1} · {2}
+{0} synced	{0} ஒத்திசைக்கப்பட்டது
+{0} had problems	{0}-இல் சிக்கல்கள் இருந்தன
+Drive removed: {0}	Drive removed: {0}
+Drive arrived: {0} [{1}]: {2} pair(s) can sync: {3}	Drive arrived: {0} [{1}]: {2} pair(s) can sync: {3}
+{0} is connected	{0} இணைக்கப்பட்டுள்ளது
+Click to sync {0}.	{0}-ஐ ஒத்திசைக்கக் கிளிக் செய்யவும்.
+Can't watch {0}: {1}	Can't watch {0}: {1}
+No folder chosen	கோப்புறை தேர்ந்தெடுக்கப்படவில்லை
+Earlier versions · {0}	முந்தைய பதிப்புகள் · {0}
+Earlier versions of {0}	{0}-இன் முந்தைய பதிப்புகள்
+Find a file	ஒரு கோப்பைக் கண்டுபிடி
+Choose a folder...	ஒரு கோப்புறையைத் தேர்ந்தெடு...
+Choose a new, empty folder for the copy	நகலுக்கு ஒரு புதிய, காலியான கோப்புறையைத் தேர்ந்தெடு
+Make the copy	நகலை உருவாக்கு
+Which sync	எந்த ஒத்திசைவு
+The backup as it was	காப்புப்பிரதி அப்போது இருந்தபடி
+Makes a copy of the whole backup as it was just before a sync, in a new folder. The backup itself isn't changed. Files added since then (and never replaced) are in the copy too, as they are now.	ஒரு ஒத்திசைவுக்குச் சற்று முன் இருந்தபடி முழுக் காப்புப்பிரதியின் நகலை ஒரு புதிய கோப்புறையில் உருவாக்கும். காப்புப்பிரதி மாற்றப்படாது. அதன் பிறகு சேர்க்கப்பட்ட (ஒருபோதும் மாற்றப்படாத) கோப்புகளும் இப்போது உள்ளபடியே நகலில் இருக்கும்.
+{0} Earlier versions can be seen when it's there.	{0} அது இருக்கும்போது முந்தைய பதிப்புகளைப் பார்க்கலாம்.
+Reading the kept versions...	வைக்கப்பட்ட பதிப்புகளைப் படிக்கிறது...
+This pair doesn't keep the files a sync replaces or deletes, so there are no earlier versions. You can change that with Edit.	ஒத்திசைவு மாற்றும் அல்லது நீக்கும் கோப்புகளை இந்த இணை வைப்பதில்லை, எனவே முந்தைய பதிப்புகள் இல்லை. திருத்து மூலம் இதை மாற்றலாம்.
+No earlier versions yet. When a sync replaces or deletes a file, the old one is kept here ({0}).	இன்னும் முந்தைய பதிப்புகள் இல்லை. ஒத்திசைவு ஒரு கோப்பை மாற்றும்போதோ நீக்கும்போதோ, பழையது இங்கே வைக்கப்படும் ({0}).
+{0} of {1} ({2}), from {3}	{1}-இன் {0} ({2}), {3} அன்று
+earlier version	முந்தைய பதிப்பு
+1 file deleted since	அதன் பிறகு 1 கோப்பு நீக்கப்பட்டது
+{0} files deleted since	அதன் பிறகு {0} கோப்புகள் நீக்கப்பட்டன
+Just before the sync on {0}	{0} அன்று ஒத்திசைவுக்குச் சற்று முன்
+No file has those words.	எந்தக் கோப்பிலும் அந்தச் சொற்கள் இல்லை.
+(top folder)	(மேல் கோப்புறை)
+· not in the backup now (deleted)	· இப்போது காப்புப்பிரதியில் இல்லை (நீக்கப்பட்டது)
+Until {0}	{0} வரை
+{0} · last changed {1}	{0} · கடைசியாக மாற்றப்பட்டது {1}
+Open a copy to look at it	பார்க்க ஒரு நகலைத் திற
+Put back	திரும்ப வை
+Put this version back in its usual place	இந்தப் பதிப்பை அதன் வழக்கமான இடத்தில் திரும்ப வை
+Show in its folder	அதன் கோப்புறையில் காட்டு
+KUDUSYNC versions	KUDUSYNC versions
+It couldn't be opened: {0}	திறக்க முடியவில்லை: {0}
+This pair is being synced right now. Try again when it's finished.	இந்த இணை இப்போது ஒத்திசைக்கப்படுகிறது. முடிந்ததும் மீண்டும் முயற்சிக்கவும்.
+Put back the version of "{0}" from before {1}?\n\nThe file there now is kept with the earlier versions first, so you can go back to it.	{1}-க்கு முந்தைய "{0}"-இன் பதிப்பைத் திரும்ப வைக்கவா?\n\nஇப்போது அங்குள்ள கோப்பு முதலில் முந்தைய பதிப்புகளுடன் வைக்கப்படும், எனவே அதற்குத் திரும்பலாம்.
+It couldn't be put back: {0}	திரும்ப வைக்க முடியவில்லை: {0}
+Choose which sync first.	முதலில் எந்த ஒத்திசைவு என்று தேர்ந்தெடுக்கவும்.
+Working out what was there...	அங்கே என்ன இருந்தது என்று கணக்கிடுகிறது...
+Copying: {0} of {1} files	நகலெடுக்கிறது: {1} கோப்புகளில் {0}
+Done: {0} copied into {1}, as the backup was before the sync on {2}.{3}	முடிந்தது: {2} அன்று ஒத்திசைவுக்கு முன் காப்புப்பிரதி இருந்தபடி {0}, {1}-க்கு நகலெடுக்கப்பட்டது.{3}
+ {0} couldn't be copied (first: {1}).	{0}-ஐ நகலெடுக்க முடியவில்லை (முதலாவது: {1}).
+Stopped. The files copied so far are in the folder.	நிறுத்தப்பட்டது. இதுவரை நகலெடுத்த கோப்புகள் கோப்புறையில் உள்ளன.
+{0} file	{0} கோப்பு
+{0} files	{0} கோப்புகள்
+{0} conflict	{0} முரண்பாடு
+{0} conflicts	{0} முரண்பாடுகள்
+{0} link	{0} இணைப்பு
+{0} links	{0} இணைப்புகள்
+{0} item	{0} உருப்படி
+{0} items	{0} உருப்படிகள்
+{0} pair	{0} இணை
+{0} pairs	{0} இணைகள்
+{0} step	{0} படி
+{0} steps	{0} படிகள்
+{0} earlier version	{0} முந்தைய பதிப்பு
+{0} earlier versions	{0} முந்தைய பதிப்புகள்
+{0} sync	{0} ஒத்திசைவு
+{0} syncs	{0} ஒத்திசைவுகள்
+{0} version	{0} பதிப்பு
+{0} versions	{0} பதிப்புகள்
