@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	Arrêté. Les fichiers copi�
 {0} syncs	{0} synchronisations
 {0} version	{0} version
 {0} versions	{0} versions
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	Choisissez où remettre les fichiers.
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	La sauvegarde est introuvable. Branchez le disque où elle se trouve, ou choisissez le dossier de la sauvegarde.
+Choose a folder outside the backup, so the backup itself stays as it is.	Choisissez un dossier hors de la sauvegarde, pour que la sauvegarde reste telle quelle.
+Restore everything	Tout restaurer
+Wait for the sync to finish, then restore.	Attendez la fin de la synchronisation, puis restaurez.
+New PC? Restore everything from a backup drive	Nouveau PC ? Tout restaurer depuis un disque de sauvegarde
+Restore everything · {0}	Tout restaurer · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	Remet les fichiers d'une sauvegarde, par exemple sur un nouveau PC. La sauvegarde n'est pas modifiée, et rien sur ce PC n'est remplacé sans être gardé d'abord.
+Next	Suivant
+Step {0} of {1}	Étape {0} sur {1}
+Restore	Restaurer
+Choose the backup to restore from.	Choisissez la sauvegarde à restaurer.
+Which backup?	Quelle sauvegarde ?
+The backup in {0}, of {1}	La sauvegarde dans {0}, de {1}
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	Il n'y a pas encore de paire de sauvegarde sur ce PC : sur un nouveau PC, choisissez le dossier de la sauvegarde sur le disque branché.
+A backup folder I choose (on a drive I plugged in)	Un dossier de sauvegarde que je choisis (sur un disque branché)
+Choose the backup folder (the one with your files in it)	Choisissez le dossier de la sauvegarde (celui avec vos fichiers)
+Reading the kept versions…	Lecture des versions gardées…
+From when?	De quand ?
+As it is now (the latest backup)	Comme elle est maintenant (la dernière sauvegarde)
+As it was before the backup of {0}	Comme elle était avant la sauvegarde du {0}
+No earlier versions are kept for this backup, so it's restored as it is now.	Aucune version antérieure n'est gardée pour cette sauvegarde : elle est restaurée telle qu'elle est maintenant.
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	Les dates antérieures prennent chaque fichier tel qu'il était alors, dans les versions gardées, et ramènent les fichiers supprimés depuis.
+Where to?	Où ?
+Where it came from	Là d'où ils viennent
+Another folder	Un autre dossier
+Choose where to put the files back	Choisissez où remettre les fichiers
+Files already there and the same are left. Files there that are different are put aside first, never lost.	Les fichiers déjà là et identiques sont laissés. Ceux qui sont différents sont mis de côté d'abord, jamais perdus.
+Working out what to put back…	Calcul de ce qui est à remettre…
+The backup couldn't be read: {0}	La sauvegarde n'a pas pu être lue : {0}
+Check, then restore	Vérifier, puis restaurer
+From: {0}	Depuis : {0}
+To: {0}	Vers : {0}
+Everything is already there: nothing needs putting back.	Tout est déjà là : rien à remettre.
+{0} will be put back ({1}).	{0} seront remis ({1}).
+{0} already there and the same: left as they are.	{0} déjà là et identiques : laissés tels quels.
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} différents de la sauvegarde : chacun est d'abord déplacé dans « {1} », puis la copie de la sauvegarde prend sa place.
+{0} in {1} will be put aside into "{2}" first. Restore?	{0} dans {1} seront d'abord mis de côté dans « {2} ». Restaurer ?
+Putting the files back…	Remise des fichiers…
+Putting the files back: {0} of {1}	Remise des fichiers : {0} sur {1}
+Done: {0} put back into {1}.	Terminé : {0} remis dans {1}.
+{0} that were different are in "{1}".	Les {0} qui étaient différents sont dans « {1} ».
+{0} couldn't be put back (first: {1}).	{0} n'ont pas pu être remis (le premier : {1}).
+Open the folder	Ouvrir le dossier
+Stopped. The files put back so far are in the folder.	Arrêté. Les fichiers remis jusque-là sont dans le dossier.

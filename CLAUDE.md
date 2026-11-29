@@ -41,6 +41,12 @@ out\KUDUSYNC\KUDUSYNC.exe --self-test        (Windows only; needs administrator 
   `CopyAsItWas` writes that into a new, empty folder outside the backup (`CheckTarget`); `PutBack` keeps the current file
   first (`History` with `always`, even for pairs that keep nothing). The window is `Views/VersionsWindow.cs`.
 
+- Restore everything (1.6): `Core/Restore.cs` (`Backups`: one-way pairs; `CheckTarget`: outside the backup and its kept
+  versions, files in it allowed; `Plan`: the backup now, or `Versions.AsItWas` before a run, each file Copy / Same (size and
+  time within 2 s) / PutAside; `Run`: the file there moved into "_KUDUSYNC Put aside\<run time>\" first, the copy written
+  as ".kudusync-tmp" then put in place, put back if the copy fails). `Views/RestoreWindow.cs`: four steps (which, when,
+  where, check); opened from the header and the welcome page (`MainWindow.ShowRestore`), not while a sync runs.
+
 - Backups that need looking at (1.4): `Core/Alerts.cs` finds them from the pairs and the run history (`Find`): the
   last run was a scheduled one that failed or was paused (red) or ran with problems (orange); or the pair hasn't really
   backed up (Ok or Warnings) since two scheduled times went by (`MissedSince`, with 30 minutes' grace; from when the

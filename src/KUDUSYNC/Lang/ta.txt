@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	நிறுத்தப்�
 {0} syncs	{0} ஒத்திசைவுகள்
 {0} version	{0} பதிப்பு
 {0} versions	{0} பதிப்புகள்
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	கோப்புகளை எங்கே திரும்ப வைப்பது எனத் தேர்ந்தெடுக்கவும்.
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	காப்புப்பிரதியைக் காணவில்லை. அது உள்ள இயக்ககத்தை இணைக்கவும், அல்லது காப்புப்பிரதி கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Choose a folder outside the backup, so the backup itself stays as it is.	காப்புப்பிரதி அப்படியே இருக்க, அதற்கு வெளியே உள்ள ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+Restore everything	எல்லாவற்றையும் மீட்டெடு
+Wait for the sync to finish, then restore.	ஒத்திசைவு முடியும் வரை காத்திருந்து, பின் மீட்டெடுக்கவும்.
+New PC? Restore everything from a backup drive	புதிய PC-யா? காப்புப்பிரதி இயக்ககத்திலிருந்து எல்லாவற்றையும் மீட்டெடு
+Restore everything · {0}	எல்லாவற்றையும் மீட்டெடு · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	ஒரு காப்புப்பிரதியின் கோப்புகளைத் திரும்ப வைக்கும், எ.கா. ஒரு புதிய PC-யில். காப்புப்பிரதி மாறாது, இந்த PC-யில் எதுவும் முதலில் வைத்துக்கொள்ளப்படாமல் மாற்றப்படாது.
+Next	அடுத்து
+Step {0} of {1}	படி {0} / {1}
+Restore	மீட்டெடு
+Choose the backup to restore from.	எந்தக் காப்புப்பிரதியிலிருந்து மீட்டெடுப்பது எனத் தேர்ந்தெடுக்கவும்.
+Which backup?	எந்தக் காப்புப்பிரதி?
+The backup in {0}, of {1}	{0}-இல் உள்ள {1}-இன் காப்புப்பிரதி
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	இந்த PC-யில் இன்னும் காப்புப்பிரதி இணைகள் இல்லை: புதிய PC-யில், நீங்கள் இணைத்த இயக்ககத்தில் உள்ள காப்புப்பிரதி கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+A backup folder I choose (on a drive I plugged in)	நான் தேர்ந்தெடுக்கும் காப்புப்பிரதி கோப்புறை (நான் இணைத்த இயக்ககத்தில்)
+Choose the backup folder (the one with your files in it)	காப்புப்பிரதி கோப்புறையைத் தேர்ந்தெடுக்கவும் (உங்கள் கோப்புகள் உள்ளது)
+Reading the kept versions…	வைத்திருந்த பதிப்புகளைப் படிக்கிறது…
+From when?	எப்போதையது?
+As it is now (the latest backup)	இப்போது உள்ளபடி (சமீபத்திய காப்புப்பிரதி)
+As it was before the backup of {0}	{0} காப்புப்பிரதிக்கு முன்பு இருந்தபடி
+No earlier versions are kept for this backup, so it's restored as it is now.	இந்தக் காப்புப்பிரதிக்கு முந்தைய பதிப்புகள் எதுவும் வைக்கப்படவில்லை, எனவே இப்போது உள்ளபடி மீட்டெடுக்கப்படும்.
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	முந்தைய தேதிகள் ஒவ்வொரு கோப்பையும் அப்போது இருந்தபடி, காப்புப்பிரதி வைத்திருந்த பதிப்புகளிலிருந்து எடுக்கும், பிறகு நீக்கப்பட்ட கோப்புகளையும் திரும்பக் கொண்டுவரும்.
+Where to?	எங்கே?
+Where it came from	அது வந்த இடத்திற்கு
+Another folder	வேறொரு கோப்புறை
+Choose where to put the files back	கோப்புகளை எங்கே திரும்ப வைப்பது எனத் தேர்ந்தெடுக்கவும்
+Files already there and the same are left. Files there that are different are put aside first, never lost.	ஏற்கனவே அங்கே உள்ள ஒரே மாதிரியான கோப்புகள் விடப்படும். வேறுபட்டவை முதலில் ஒதுக்கி வைக்கப்படும், ஒருபோதும் இழக்கப்படாது.
+Working out what to put back…	எதைத் திரும்ப வைப்பது எனக் கணக்கிடுகிறது…
+The backup couldn't be read: {0}	காப்புப்பிரதியைப் படிக்க முடியவில்லை: {0}
+Check, then restore	சரிபார், பின் மீட்டெடு
+From: {0}	இருந்து: {0}
+To: {0}	இதற்கு: {0}
+Everything is already there: nothing needs putting back.	எல்லாமே ஏற்கனவே அங்கே உள்ளன: எதையும் திரும்ப வைக்கத் தேவையில்லை.
+{0} will be put back ({1}).	{0} திரும்ப வைக்கப்படும் ({1}).
+{0} already there and the same: left as they are.	{0} ஏற்கனவே அங்கே ஒரே மாதிரியாக உள்ளன: அப்படியே விடப்படும்.
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} இப்போது காப்புப்பிரதியிலிருந்து வேறுபட்டவை: ஒவ்வொன்றும் முதலில் "{1}"-க்கு நகர்த்தப்படும், பின் காப்புப்பிரதியின் நகல் அதன் இடத்தில் வரும்.
+{0} in {1} will be put aside into "{2}" first. Restore?	{1}-இல் உள்ள {0} முதலில் "{2}"-இல் ஒதுக்கி வைக்கப்படும். மீட்டெடுக்கவா?
+Putting the files back…	கோப்புகளைத் திரும்ப வைக்கிறது…
+Putting the files back: {0} of {1}	கோப்புகளைத் திரும்ப வைக்கிறது: {0} / {1}
+Done: {0} put back into {1}.	முடிந்தது: {0} {1}-இல் திரும்ப வைக்கப்பட்டன.
+{0} that were different are in "{1}".	வேறுபட்டிருந்த {0} "{1}"-இல் உள்ளன.
+{0} couldn't be put back (first: {1}).	{0} திரும்ப வைக்க முடியவில்லை (முதலாவது: {1}).
+Open the folder	கோப்புறையைத் திற
+Stopped. The files put back so far are in the folder.	நிறுத்தப்பட்டது. இதுவரை திரும்ப வைத்த கோப்புகள் கோப்புறையில் உள்ளன.

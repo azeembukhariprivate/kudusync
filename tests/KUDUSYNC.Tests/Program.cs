@@ -824,6 +824,60 @@ namespace Kudusync.Tests
             Check(Versions.CheckTarget("", r, h) != null, "a folder must be chosen");
         }
 
+        /// <summary>Restoring everything: onto a new PC, again (nothing to do), over a changed file (kept first), and as it was.</summary>
+        private static void TestRestoringEverything()
+        {
+            var (r, h) = VersionedBackup();
+            var target = NewDir("new-pc");
+            Equal(null, Restore.CheckTarget(target, r, h), "a folder outside the backup is fine, even one with files in it");
+            Check(Restore.CheckTarget(Path.Combine(r, "Docs"), r, h).Contains("outside the backup"), "not inside the backup");
+            Check(Restore.CheckTarget(Path.GetDirectoryName(r), r, h).Contains("outside the backup"), "not around it");
+            Check(Restore.CheckTarget(Path.Combine(_root, "elsewhere"), Path.Combine(_root, "no backup here"), null).Contains("can't be found"), "a backup that isn't there");
+            Check(Restore.CheckTarget("", r, h) != null, "a folder must be chosen");
+            var outsideHistory = Path.Combine(_root, "hist-" + Guid.NewGuid().ToString("N").Substring(0, 6));
+            Check(Restore.CheckTarget(Path.Combine(outsideHistory, "x"), r, outsideHistory).Contains("kept versions"), "not inside the kept versions");
+
+            // A new PC: everything is copied, with the backup's own times.
+            var plan = Restore.Plan(r, h, null, target);
+            Equal("added-later.txt, Docs\\report.txt, photo.jpg", string.Join(", ", plan.Files.Select(f => f.Relative)), "every file in the backup, not its history or unfinished copies");
+            Check(plan.Files.All(f => f.Action == RestoreAction.Copy) && plan.ToCopy == 3 && plan.BytesToCopy == 3 + 2 + 5, "all of it is copied: " + plan.BytesToCopy);
+            var steps = new List<int>();
+            var result = Restore.Run(plan, new DateTime(2026, 11, 29, 20, 0, 0), (d, t) => steps.Add(d), CancellationToken.None);
+            Equal(3, result.Copied, "three files put back");
+            Check(result.PutAside == 0 && result.PutAsideFolder == null && result.Problems.Count == 0, "nothing put aside, no problems");
+            Equal("v3", Read(target, "Docs\\report.txt"), "the report as it is in the backup");
+            Equal(File.GetLastWriteTimeUtc(Path.Combine(r, "photo.jpg")), File.GetLastWriteTimeUtc(Path.Combine(target, "photo.jpg")), "with the backup's own time");
+            Check(steps.SequenceEqual(new[] { 1, 2, 3 }), "progress to the end");
+            Check(!Directory.EnumerateFiles(target, "*" + Paths.TempSuffix, SearchOption.AllDirectories).Any(), "no unfinished copies left");
+
+            // Again: everything is already there.
+            var again = Restore.Plan(r, h, null, target);
+            Check(again.ToCopy == 0 && again.AlreadyThere == 3, "nothing to do the second time");
+
+            // A file changed since: the one there now is put aside first.
+            Put(target, "Docs\\report.txt", "changed on the new PC", 30);
+            var changed = Restore.Plan(r, h, null, target);
+            Check(changed.Different == 1 && changed.ToCopy == 1 && changed.AlreadyThere == 2, "one file is different");
+            var put = Restore.Run(changed, new DateTime(2026, 11, 29, 21, 0, 0), null, CancellationToken.None);
+            Equal(1, put.PutAside, "it was put aside");
+            Equal(Path.Combine(target, Restore.PutAsideName, "2026-11-29 210000"), put.PutAsideFolder, "in a folder named after the time");
+            Equal("changed on the new PC", Read(put.PutAsideFolder, "Docs\\report.txt"), "the changed file is kept");
+            Equal("v3", Read(target, "Docs\\report.txt"), "and the backup's copy is in its place");
+
+            // As it was before the run of 10 October, into another folder.
+            var earlier = NewDir("as-it-was");
+            var old = Restore.Plan(r, h, new DateTime(2026, 10, 10, 9, 0, 0), earlier);
+            Restore.Run(old, DateTime.Now, null, CancellationToken.None);
+            Equal("v2", Read(earlier, "Docs\\report.txt"), "the report as it was then");
+            Equal("gone", Read(earlier, "old.txt"), "a file deleted since comes back");
+            Equal("older photo", Read(earlier, "photo.jpg"), "the photo as it was then");
+            Equal("v3", Read(r, "Docs\\report.txt"), "the backup itself isn't touched");
+
+            // Only backups (one way) are offered.
+            var pairs = new[] { Pair(r, target, SyncMode.Mirror), Pair(r, target, SyncMode.TwoWay), Pair(r, target, SyncMode.Update) };
+            Equal(2, Restore.Backups(pairs).Count(), "mirror and update pairs, not two-way ones");
+        }
+
         /// <summary>Putting a version back keeps the current file first.</summary>
         private static void TestPuttingAVersionBack()
         {

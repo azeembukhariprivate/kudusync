@@ -861,6 +861,62 @@ namespace Kudusync.Views
                 Expect(copy.Result == -1 && w.CopyNote.Contains("empty"), "a folder with files in it isn't used: " + w.CopyNote);
                 w.Close();
             });
+            Step("Restore everything: a backup put back on a new PC, then over a file changed since", () =>
+            {
+                var pair = main.Selected;
+                var newPc = Path.Combine(_temp, "new pc");
+                RestoreWindow Open()
+                {
+                    var w = main.ShowRestore(false);
+                    Expect(w != null, "the restore window opens");
+                    w.SkipConfirm = true;
+                    OffScreen(w);
+                    w.Show();
+                    Pump();
+                    return w;
+                }
+                void GoOn(RestoreWindow w, int step)
+                {
+                    var next = w.GoOn();
+                    WaitFor(() => next.IsCompleted, 120, "step " + step);
+                    Expect(next.Result && w.Step == step, "on to step " + step + " (at step " + w.Step + ")");
+                }
+                var r = Open();
+                Screenshots.One(r, "Restore everything");
+                r.ChoosePair(pair);
+                GoOn(r, 2);
+                Expect(r.Runs.Count >= 2, "the earlier runs are offered: " + r.Runs.Count);
+                GoOn(r, 3);
+                r.ChooseTarget(newPc);
+                GoOn(r, 4);
+                var inBackup = Versions.CurrentFiles(dst).Count;
+                Expect(r.Plan.ToCopy == inBackup && r.Plan.Different == 0, $"every file in the backup is put back ({r.Plan.ToCopy} of {inBackup})");
+                Screenshots.One(r, "Restore everything: check");
+                var run = r.RunRestore();
+                WaitFor(() => run.IsCompleted, 300, "the restore");
+                Expect(run.Result != null && run.Result.Copied == inBackup && run.Result.Problems.Count == 0, "all of it put back");
+                Expect(SameBytes(Path.Combine(newPc, "two.txt"), Path.Combine(dst, "two.txt")) && SameBytes(Path.Combine(newPc, @"Album\one.jpg"), Path.Combine(dst, @"Album\one.jpg")),
+                    "the same as the backup");
+                Expect(!Directory.Exists(Path.Combine(newPc, Paths.HistoryName)), "without the kept versions themselves");
+                Screenshots.One(r, "Restore everything: done");
+                r.Close();
+
+                // A file changed on the new PC since: restoring again puts it aside first.
+                Put(newPc, "two.txt", Pattern(100, 9));
+                r = Open();
+                r.ChoosePair(pair);
+                GoOn(r, 2);
+                GoOn(r, 3);
+                r.ChooseTarget(newPc);
+                GoOn(r, 4);
+                Expect(r.Plan.ToCopy == 1 && r.Plan.Different == 1 && r.Plan.AlreadyThere == inBackup - 1, "only the changed file: " + r.Plan.ToCopy);
+                run = r.RunRestore();
+                WaitFor(() => run.IsCompleted, 120, "the second restore");
+                Expect(run.Result != null && run.Result.PutAside == 1, "the changed file is put aside");
+                Expect(File.ReadAllBytes(Path.Combine(run.Result.PutAsideFolder, "two.txt")).SequenceEqual(Pattern(100, 9)), "and kept");
+                Expect(SameBytes(Path.Combine(newPc, "two.txt"), Path.Combine(dst, "two.txt")), "the backup's copy is in its place");
+                r.Close();
+            });
             Step("Edit window for an existing pair", () => ShowAndClose(new PairEditor(main, main.Pairs[0].Clone(), main.Pairs.ToList(), false)));
             Step("Dark theme", () =>
             {

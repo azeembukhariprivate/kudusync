@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	توقف. الملفات ا�
 {0} syncs	{0} مزامنات
 {0} version	{0} نسخة
 {0} versions	{0} نسخ
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	اختر أين تُعاد الملفات.
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	تعذّر العثور على النسخة الاحتياطية. وصّل محرك الأقراص الذي عليه، أو اختر مجلد النسخة الاحتياطية.
+Choose a folder outside the backup, so the backup itself stays as it is.	اختر مجلدًا خارج النسخة الاحتياطية، لتبقى النسخة كما هي.
+Restore everything	استعادة كل شيء
+Wait for the sync to finish, then restore.	انتظر حتى تنتهي المزامنة، ثم استعد.
+New PC? Restore everything from a backup drive	جهاز جديد؟ استعد كل شيء من محرك النسخ الاحتياطي
+Restore everything · {0}	استعادة كل شيء · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	يعيد ملفات نسخة احتياطية، مثلًا على جهاز جديد. لا تتغير النسخة الاحتياطية، ولا يُستبدل شيء على هذا الجهاز دون الاحتفاظ به أولًا.
+Next	التالي
+Step {0} of {1}	الخطوة {0} من {1}
+Restore	استعادة
+Choose the backup to restore from.	اختر النسخة الاحتياطية للاستعادة منها.
+Which backup?	أي نسخة احتياطية؟
+The backup in {0}, of {1}	النسخة الاحتياطية في {0}، لـ {1}
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	لا توجد أزواج نسخ احتياطي على هذا الجهاز بعد: على جهاز جديد، اختر مجلد النسخة الاحتياطية على المحرك الذي وصّلته.
+A backup folder I choose (on a drive I plugged in)	مجلد نسخة احتياطية أختاره (على محرك وصّلته)
+Choose the backup folder (the one with your files in it)	اختر مجلد النسخة الاحتياطية (الذي فيه ملفاتك)
+Reading the kept versions…	جارٍ قراءة النسخ المحفوظة…
+From when?	من أي وقت؟
+As it is now (the latest backup)	كما هي الآن (أحدث نسخة احتياطية)
+As it was before the backup of {0}	كما كانت قبل النسخة الاحتياطية في {0}
+No earlier versions are kept for this backup, so it's restored as it is now.	لا تُحفظ نسخ سابقة لهذه النسخة الاحتياطية، لذا تُستعاد كما هي الآن.
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	التواريخ السابقة تأخذ كل ملف كما كان حينها، من النسخ التي حفظتها النسخة الاحتياطية، وتعيد الملفات المحذوفة منذ ذلك.
+Where to?	إلى أين؟
+Where it came from	حيث كانت
+Another folder	مجلد آخر
+Choose where to put the files back	اختر أين تُعاد الملفات
+Files already there and the same are left. Files there that are different are put aside first, never lost.	تُترك الملفات الموجودة هناك والمطابقة. أما المختلفة فتُوضع جانبًا أولًا، ولا تضيع أبدًا.
+Working out what to put back…	جارٍ حساب ما يُعاد…
+The backup couldn't be read: {0}	تعذّرت قراءة النسخة الاحتياطية: {0}
+Check, then restore	تحقق، ثم استعد
+From: {0}	من: {0}
+To: {0}	إلى: {0}
+Everything is already there: nothing needs putting back.	كل شيء موجود بالفعل: لا حاجة لإعادة شيء.
+{0} will be put back ({1}).	ستُعاد {0} ({1}).
+{0} already there and the same: left as they are.	{0} موجودة بالفعل ومطابقة: تُترك كما هي.
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} مختلفة الآن عن النسخة الاحتياطية: يُنقل كل منها أولًا إلى "{1}"، ثم تأخذ نسخة الاحتياط مكانه.
+{0} in {1} will be put aside into "{2}" first. Restore?	ستوضع {0} في {1} جانبًا أولًا في "{2}". استعادة؟
+Putting the files back…	جارٍ إعادة الملفات…
+Putting the files back: {0} of {1}	جارٍ إعادة الملفات: {0} من {1}
+Done: {0} put back into {1}.	تم: أُعيدت {0} إلى {1}.
+{0} that were different are in "{1}".	الـ {0} التي كانت مختلفة موجودة في "{1}".
+{0} couldn't be put back (first: {1}).	تعذّرت إعادة {0} (الأول: {1}).
+Open the folder	فتح المجلد
+Stopped. The files put back so far are in the folder.	توقف. الملفات التي أُعيدت حتى الآن موجودة في المجلد.

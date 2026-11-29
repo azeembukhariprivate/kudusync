@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	रोका गया। �
 {0} syncs	{0} सिंक
 {0} version	{0} संस्करण
 {0} versions	{0} संस्करण
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	चुनें कि फ़ाइलें कहाँ वापस रखनी हैं।
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	बैकअप नहीं मिला। जिस ड्राइव पर वह है उसे लगाएँ, या बैकअप फ़ोल्डर चुनें।
+Choose a folder outside the backup, so the backup itself stays as it is.	बैकअप के बाहर का कोई फ़ोल्डर चुनें, ताकि बैकअप जैसा है वैसा रहे।
+Restore everything	सब वापस लाएँ
+Wait for the sync to finish, then restore.	सिंक पूरा होने तक रुकें, फिर वापस लाएँ।
+New PC? Restore everything from a backup drive	नया पीसी? बैकअप ड्राइव से सब वापस लाएँ
+Restore everything · {0}	सब वापस लाएँ · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	बैकअप की फ़ाइलें वापस रखता है, जैसे किसी नए पीसी पर। बैकअप नहीं बदलता, और इस पीसी पर कुछ भी पहले सँभाले बिना नहीं बदला जाता।
+Next	आगे
+Step {0} of {1}	चरण {0} / {1}
+Restore	वापस लाएँ
+Choose the backup to restore from.	चुनें कि किस बैकअप से वापस लाना है।
+Which backup?	कौन-सा बैकअप?
+The backup in {0}, of {1}	{0} में {1} का बैकअप
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	इस पीसी पर अभी कोई बैकअप जोड़ी नहीं है: नए पीसी पर, लगाई गई ड्राइव पर बैकअप फ़ोल्डर चुनें।
+A backup folder I choose (on a drive I plugged in)	मेरा चुना बैकअप फ़ोल्डर (मेरी लगाई ड्राइव पर)
+Choose the backup folder (the one with your files in it)	बैकअप फ़ोल्डर चुनें (जिसमें आपकी फ़ाइलें हैं)
+Reading the kept versions…	रखे गए संस्करण पढ़े जा रहे हैं…
+From when?	कब का?
+As it is now (the latest backup)	जैसा अभी है (सबसे नया बैकअप)
+As it was before the backup of {0}	{0} के बैकअप से पहले जैसा था
+No earlier versions are kept for this backup, so it's restored as it is now.	इस बैकअप के कोई पिछले संस्करण नहीं रखे गए, इसलिए जैसा अभी है वैसा वापस आएगा।
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	पुरानी तारीखें हर फ़ाइल को तब जैसी थी वैसी लेती हैं, बैकअप के रखे संस्करणों से, और बाद में मिटाई गई फ़ाइलें भी वापस लाती हैं।
+Where to?	कहाँ?
+Where it came from	जहाँ से आया था
+Another folder	कोई दूसरा फ़ोल्डर
+Choose where to put the files back	चुनें कि फ़ाइलें कहाँ वापस रखनी हैं
+Files already there and the same are left. Files there that are different are put aside first, never lost.	जो फ़ाइलें वहाँ पहले से एक जैसी हैं उन्हें छोड़ दिया जाता है। जो अलग हैं उन्हें पहले अलग रखा जाता है, कभी खोया नहीं जाता।
+Working out what to put back…	तय किया जा रहा है कि क्या वापस रखना है…
+The backup couldn't be read: {0}	बैकअप पढ़ा नहीं जा सका: {0}
+Check, then restore	जाँचें, फिर वापस लाएँ
+From: {0}	कहाँ से: {0}
+To: {0}	कहाँ: {0}
+Everything is already there: nothing needs putting back.	सब पहले से वहाँ है: कुछ भी वापस रखने की ज़रूरत नहीं।
+{0} will be put back ({1}).	{0} वापस रखी जाएँगी ({1})।
+{0} already there and the same: left as they are.	{0} पहले से वहाँ हैं और एक जैसी: जैसी हैं वैसी छोड़ी जाएँगी।
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} अभी बैकअप से अलग हैं: हर एक पहले "{1}" में ले जाई जाती है, फिर बैकअप की कॉपी उसकी जगह आती है।
+{0} in {1} will be put aside into "{2}" first. Restore?	{1} में {0} पहले "{2}" में अलग रखी जाएँगी। वापस लाएँ?
+Putting the files back…	फ़ाइलें वापस रखी जा रही हैं…
+Putting the files back: {0} of {1}	फ़ाइलें वापस रखी जा रही हैं: {1} में से {0}
+Done: {0} put back into {1}.	हो गया: {0} {1} में वापस रखी गईं।
+{0} that were different are in "{1}".	जो {0} अलग थीं वे "{1}" में हैं।
+{0} couldn't be put back (first: {1}).	{0} वापस नहीं रखी जा सकीं (पहली: {1})।
+Open the folder	फ़ोल्डर खोलें
+Stopped. The files put back so far are in the folder.	रोका गया। अब तक वापस रखी गई फ़ाइलें फ़ोल्डर में हैं।

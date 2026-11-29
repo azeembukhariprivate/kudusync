@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	നിർത്തി. ഇ�
 {0} syncs	{0} സിങ്കുകൾ
 {0} version	{0} പതിപ്പ്
 {0} versions	{0} പതിപ്പുകൾ
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	ഫയലുകൾ എവിടെ തിരികെ വയ്ക്കണമെന്ന് തിരഞ്ഞെടുക്കുക.
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	ബാക്കപ്പ് കണ്ടെത്താനായില്ല. അതുള്ള ഡ്രൈവ് കണക്ട് ചെയ്യുക, അല്ലെങ്കിൽ ബാക്കപ്പ് ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+Choose a folder outside the backup, so the backup itself stays as it is.	ബാക്കപ്പിന് പുറത്തുള്ള ഒരു ഫോൾഡർ തിരഞ്ഞെടുക്കുക, ബാക്കപ്പ് അതേപോലെ നിലനിൽക്കാൻ.
+Restore everything	എല്ലാം തിരികെ കൊണ്ടുവരിക
+Wait for the sync to finish, then restore.	സിങ്ക് തീരുന്നതുവരെ കാത്തിരിക്കുക, എന്നിട്ട് തിരികെ കൊണ്ടുവരിക.
+New PC? Restore everything from a backup drive	പുതിയ PC ആണോ? ഒരു ബാക്കപ്പ് ഡ്രൈവിൽ നിന്ന് എല്ലാം തിരികെ കൊണ്ടുവരിക
+Restore everything · {0}	എല്ലാം തിരികെ കൊണ്ടുവരിക · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	ഒരു ബാക്കപ്പിലെ ഫയലുകൾ തിരികെ വയ്ക്കുന്നു, ഉദാഹരണത്തിന് ഒരു പുതിയ PC-യിൽ. ബാക്കപ്പ് മാറ്റില്ല, ഈ PC-യിലെ ഒന്നും ആദ്യം സൂക്ഷിക്കാതെ മാറ്റിവയ്ക്കില്ല.
+Next	അടുത്തത്
+Step {0} of {1}	ഘട്ടം {0} / {1}
+Restore	തിരികെ കൊണ്ടുവരിക
+Choose the backup to restore from.	ഏത് ബാക്കപ്പിൽ നിന്ന് എന്ന് തിരഞ്ഞെടുക്കുക.
+Which backup?	ഏത് ബാക്കപ്പ്?
+The backup in {0}, of {1}	{0}-ലെ ബാക്കപ്പ്, {1}-ന്റേത്
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	ഈ PC-യിൽ ഇതുവരെ ബാക്കപ്പ് ജോഡികളില്ല: പുതിയ PC-യിൽ, നിങ്ങൾ കണക്ട് ചെയ്ത ഡ്രൈവിലെ ബാക്കപ്പ് ഫോൾഡർ തിരഞ്ഞെടുക്കുക.
+A backup folder I choose (on a drive I plugged in)	ഞാൻ തിരഞ്ഞെടുക്കുന്ന ഒരു ബാക്കപ്പ് ഫോൾഡർ (ഞാൻ കണക്ട് ചെയ്ത ഡ്രൈവിൽ)
+Choose the backup folder (the one with your files in it)	ബാക്കപ്പ് ഫോൾഡർ തിരഞ്ഞെടുക്കുക (നിങ്ങളുടെ ഫയലുകളുള്ളത്)
+Reading the kept versions…	സൂക്ഷിച്ച പതിപ്പുകൾ വായിക്കുന്നു…
+From when?	എപ്പോഴത്തേത്?
+As it is now (the latest backup)	ഇപ്പോഴുള്ളതുപോലെ (ഏറ്റവും പുതിയ ബാക്കപ്പ്)
+As it was before the backup of {0}	{0}-ലെ ബാക്കപ്പിന് മുമ്പ് ഉണ്ടായിരുന്നതുപോലെ
+No earlier versions are kept for this backup, so it's restored as it is now.	ഈ ബാക്കപ്പിന് പഴയ പതിപ്പുകളൊന്നും സൂക്ഷിച്ചിട്ടില്ല, അതിനാൽ ഇപ്പോഴുള്ളതുപോലെ തിരികെ കൊണ്ടുവരും.
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	പഴയ തീയതികൾ ഓരോ ഫയലും അന്ന് ഉണ്ടായിരുന്നതുപോലെ എടുക്കും, ബാക്കപ്പ് സൂക്ഷിച്ച പതിപ്പുകളിൽ നിന്ന്, പിന്നീട് മായ്ച്ച ഫയലുകളും തിരികെ കൊണ്ടുവരും.
+Where to?	എവിടേക്ക്?
+Where it came from	അത് വന്ന ഇടത്തേക്ക്
+Another folder	മറ്റൊരു ഫോൾഡർ
+Choose where to put the files back	ഫയലുകൾ എവിടെ തിരികെ വയ്ക്കണമെന്ന് തിരഞ്ഞെടുക്കുക
+Files already there and the same are left. Files there that are different are put aside first, never lost.	അവിടെ ഇതിനകമുള്ള ഒരേ ഫയലുകൾ അതേപടി വിടും. വ്യത്യസ്തമായവ ആദ്യം മാറ്റിവയ്ക്കും, ഒരിക്കലും നഷ്ടപ്പെടില്ല.
+Working out what to put back…	എന്തെല്ലാം തിരികെ വയ്ക്കണമെന്ന് കണക്കാക്കുന്നു…
+The backup couldn't be read: {0}	ബാക്കപ്പ് വായിക്കാനായില്ല: {0}
+Check, then restore	പരിശോധിക്കുക, എന്നിട്ട് തിരികെ കൊണ്ടുവരിക
+From: {0}	എവിടെ നിന്ന്: {0}
+To: {0}	എവിടേക്ക്: {0}
+Everything is already there: nothing needs putting back.	എല്ലാം ഇതിനകം അവിടെയുണ്ട്: ഒന്നും തിരികെ വയ്ക്കേണ്ടതില്ല.
+{0} will be put back ({1}).	{0} തിരികെ വയ്ക്കും ({1}).
+{0} already there and the same: left as they are.	{0} ഇതിനകം അവിടെയുണ്ട്, ഒരേപോലെ: അതേപടി വിടും.
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} ഇപ്പോൾ ബാക്കപ്പിൽ നിന്ന് വ്യത്യസ്തമാണ്: ഓരോന്നും ആദ്യം "{1}"-ലേക്ക് മാറ്റും, എന്നിട്ട് ബാക്കപ്പിലെ പകർപ്പ് അതിന്റെ സ്ഥാനത്ത് വരും.
+{0} in {1} will be put aside into "{2}" first. Restore?	{1}-ലെ {0} ആദ്യം "{2}"-ലേക്ക് മാറ്റിവയ്ക്കും. തിരികെ കൊണ്ടുവരണോ?
+Putting the files back…	ഫയലുകൾ തിരികെ വയ്ക്കുന്നു…
+Putting the files back: {0} of {1}	ഫയലുകൾ തിരികെ വയ്ക്കുന്നു: {1}-ൽ {0}
+Done: {0} put back into {1}.	കഴിഞ്ഞു: {0} {1}-ലേക്ക് തിരികെ വച്ചു.
+{0} that were different are in "{1}".	വ്യത്യസ്തമായിരുന്ന {0} "{1}"-ൽ ഉണ്ട്.
+{0} couldn't be put back (first: {1}).	{0} തിരികെ വയ്ക്കാനായില്ല (ആദ്യത്തേത്: {1}).
+Open the folder	ഫോൾഡർ തുറക്കുക
+Stopped. The files put back so far are in the folder.	നിർത്തി. ഇതുവരെ തിരികെ വച്ച ഫയലുകൾ ഫോൾഡറിലുണ്ട്.

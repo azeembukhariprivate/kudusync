@@ -543,3 +543,49 @@ Stopped. The files copied so far are in the folder.	Detenido. Los archivos copia
 {0} syncs	{0} sincronizaciones
 {0} version	{0} versión
 {0} versions	{0} versiones
+_KUDUSYNC Put aside	_KUDUSYNC Put aside
+Choose where to put the files back.	Elige dónde volver a poner los archivos.
+The backup can't be found. Plug in the drive it's on, or choose the backup folder.	No se encuentra la copia de seguridad. Conecta la unidad donde está, o elige la carpeta de la copia.
+Choose a folder outside the backup, so the backup itself stays as it is.	Elige una carpeta fuera de la copia de seguridad, para que la copia quede como está.
+Restore everything	Restaurarlo todo
+Wait for the sync to finish, then restore.	Espera a que termine la sincronización y luego restaura.
+New PC? Restore everything from a backup drive	¿PC nuevo? Restaurarlo todo desde una unidad de copia de seguridad
+Restore everything · {0}	Restaurarlo todo · {0}
+Puts a backup's files back, for example on a new PC. The backup itself isn't changed, and nothing on this PC is replaced without being kept first.	Vuelve a poner los archivos de una copia de seguridad, por ejemplo en un PC nuevo. La copia no se cambia, y nada de este PC se sustituye sin guardarlo antes.
+Next	Siguiente
+Step {0} of {1}	Paso {0} de {1}
+Restore	Restaurar
+Choose the backup to restore from.	Elige la copia de seguridad de la que restaurar.
+Which backup?	¿Qué copia de seguridad?
+The backup in {0}, of {1}	La copia en {0}, de {1}
+There are no backup pairs on this PC yet: on a new PC, choose the backup folder on the drive you plugged in.	Aún no hay pares de copia de seguridad en este PC: en un PC nuevo, elige la carpeta de la copia en la unidad que conectaste.
+A backup folder I choose (on a drive I plugged in)	Una carpeta de copia que elijo yo (en una unidad que conecté)
+Choose the backup folder (the one with your files in it)	Elige la carpeta de la copia (la que tiene tus archivos)
+Reading the kept versions…	Leyendo las versiones guardadas…
+From when?	¿De cuándo?
+As it is now (the latest backup)	Como está ahora (la copia más reciente)
+As it was before the backup of {0}	Como estaba antes de la copia del {0}
+No earlier versions are kept for this backup, so it's restored as it is now.	No se guardan versiones anteriores de esta copia, así que se restaura como está ahora.
+Earlier dates take each file as it was then, from the versions the backup kept, and bring back files deleted since.	Las fechas anteriores toman cada archivo como estaba entonces, de las versiones que guardó la copia, y recuperan los archivos borrados desde entonces.
+Where to?	¿Adónde?
+Where it came from	Donde estaba
+Another folder	Otra carpeta
+Choose where to put the files back	Elige dónde volver a poner los archivos
+Files already there and the same are left. Files there that are different are put aside first, never lost.	Los archivos que ya están allí y son iguales se dejan. Los que son distintos se apartan primero, nunca se pierden.
+Working out what to put back…	Calculando qué volver a poner…
+The backup couldn't be read: {0}	No se pudo leer la copia de seguridad: {0}
+Check, then restore	Revisa y restaura
+From: {0}	De: {0}
+To: {0}	A: {0}
+Everything is already there: nothing needs putting back.	Todo está ya allí: no hay nada que volver a poner.
+{0} will be put back ({1}).	Se volverán a poner {0} ({1}).
+{0} already there and the same: left as they are.	{0} ya están allí y son iguales: se dejan como están.
+{0} there now different from the backup: each is moved into "{1}" first, then the backup's copy goes in its place.	{0} distintos de la copia: cada uno se mueve primero a "{1}" y luego la copia ocupa su lugar.
+{0} in {1} will be put aside into "{2}" first. Restore?	{0} en {1} se apartarán primero en "{2}". ¿Restaurar?
+Putting the files back…	Volviendo a poner los archivos…
+Putting the files back: {0} of {1}	Volviendo a poner los archivos: {0} de {1}
+Done: {0} put back into {1}.	Hecho: {0} vueltos a poner en {1}.
+{0} that were different are in "{1}".	Los {0} que eran distintos están en "{1}".
+{0} couldn't be put back (first: {1}).	No se pudieron volver a poner {0} (el primero: {1}).
+Open the folder	Abrir la carpeta
+Stopped. The files put back so far are in the folder.	Detenido. Los archivos puestos hasta ahora están en la carpeta.

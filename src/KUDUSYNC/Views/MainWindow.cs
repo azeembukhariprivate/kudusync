@@ -61,7 +61,7 @@ namespace Kudusync.Views
             root.RowDefinitions.Add(new RowDefinition());
             root.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
 
-            var header = Ui.Columns(Ui.Auto, Ui.Star(), Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto);
+            var header = Ui.Columns(Ui.Auto, Ui.Star(), Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto, Ui.Auto);
             header.Margin = new Thickness(16, 10, 12, 10);
             var brand = Ui.Row(LogoTile.Create(26), Ui.Text("KUDUSYNC", 15, bold: true).Margin(10, 0, 0, 0));
             brand.Cursor = System.Windows.Input.Cursors.Hand;
@@ -73,9 +73,10 @@ namespace Kudusync.Views
             _import = Ui.Button("Import from SyncToy", "IconImport", "GhostButton", (s, e) => ImportFromSyncToy());
             _import.Visibility = SyncToyImport.Available ? Visibility.Visible : Visibility.Collapsed;
             header.Children.Add(_import.At(0, 3));
-            header.Children.Add(Ui.Button("History", "IconHistory", "GhostButton", (s, e) => { if (!IsBusy) ShowHistory(); }).At(0, 4));
-            header.Children.Add(Ui.Button("Settings", "IconSettings", "GhostButton", (s, e) => new SettingsWindow(this).ShowDialog()).At(0, 5));
-            header.Children.Add(Ui.Button("About", "IconInfo", "GhostButton", (s, e) => About.Show(this)).At(0, 6));
+            header.Children.Add(Ui.Button("Restore everything", "IconDrive", "GhostButton", (s, e) => ShowRestore()).At(0, 4));
+            header.Children.Add(Ui.Button("History", "IconHistory", "GhostButton", (s, e) => { if (!IsBusy) ShowHistory(); }).At(0, 5));
+            header.Children.Add(Ui.Button("Settings", "IconSettings", "GhostButton", (s, e) => new SettingsWindow(this).ShowDialog()).At(0, 6));
+            header.Children.Add(Ui.Button("About", "IconInfo", "GhostButton", (s, e) => About.Show(this)).At(0, 7));
             root.Children.Add(new Border { Child = header, BorderThickness = new Thickness(0, 0, 0, 1) }
                 .Res(Border.BackgroundProperty, "SurfaceBg").Res(Border.BorderBrushProperty, "BorderBrush").At(0));
 
@@ -423,6 +424,19 @@ namespace Kudusync.Views
             }
         }
 
+        /// <summary>Opens the restore window (not while a sync is running).</summary>
+        public RestoreWindow ShowRestore(bool modal = true)
+        {
+            if (IsBusy)
+            {
+                Dialogs.Info(this, "Wait for the sync to finish, then restore.");
+                return null;
+            }
+            var w = new RestoreWindow(this, _pairs);
+            if (modal) w.ShowDialog();
+            return w;
+        }
+
         /// <summary>What's shown when there are no pairs yet.</summary>
         private void ShowWelcome()
         {
@@ -435,6 +449,8 @@ namespace Kudusync.Views
             var buttons = Ui.Row(Ui.Button("Create a folder pair", "IconPlus", "PrimaryButton", (s, e) => NewPair(null)));
             if (SyncToyImport.Available) buttons.Children.Add(Ui.Button("Import from SyncToy", "IconImport", "SecondaryButton", (s, e) => ImportFromSyncToy()).Margin(10, 0, 0, 0));
             content.Children.Add(buttons.Margin(0, 22, 0, 0));
+            content.Children.Add(Ui.Link("New PC? Restore everything from a backup drive", (s, e) => ShowRestore()).Margin(0, 14, 0, 0));
+            ((FrameworkElement)content.Children[content.Children.Count - 1]).HorizontalAlignment = HorizontalAlignment.Left;
             var card = Ui.Card(content, 32);
             card.MaxWidth = 560;
             card.HorizontalAlignment = HorizontalAlignment.Center;
