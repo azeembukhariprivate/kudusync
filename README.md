@@ -43,6 +43,7 @@
   - a drive letter for a network folder (like `Z:`) is kept as the network folder itself, because scheduled backups don't see the letters File Explorer connects.
 - **Schedules** (every day, certain days, every few hours, or when you sign in) are Windows Task Scheduler tasks, so they run even when KUDUSYNC is closed, without administrator rights, and missed runs happen as soon as the PC is back on. They run while you're signed in to Windows (a locked screen is fine); a run missed while you were signed out happens when you sign in again.
 - **In the notification area** (optional): **live sync** keeps a pair in step a short while after files change, and a **notification when a pair's USB drive is plugged in** lets you sync it with one click.
+- **For scripts**: `kudusync --sync "Photos backup"` syncs a pair without a window and says by its exit code how it went; `--list` shows the pairs and `--preview` what would be done (see [Command line](#command-line-for-scripts)).
 - **Right-click a folder** in File Explorer: *Sync with KUDUSYNC* runs the pairs that use it; *Back up this folder with KUDUSYNC…* creates a new pair (optional, chosen when installing or in Settings).
 - **Import from SyncToy**: SyncToy 2.x's folder pairs are read straight from its settings and brought across, with their filters and "Check file contents".
 - **Compare file contents** (optional, per pair): files with the same size and date are also compared byte by byte, to catch changes those don't show. Slower, since the files are read on both sides.
@@ -67,6 +68,27 @@ Files are compared by size and modified time (allowing for the 2-second precisio
 - `KUDUSYNC-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUSYNC.exe`. The portable copy keeps its pairs and logs in a `Data` folder beside it.
 
 Requires Windows 10 or 11 (the .NET Framework 4.8 it uses is already part of Windows).
+
+## Command line, for scripts
+
+`KUDUSYNC.com`, next to `KUDUSYNC.exe`, runs commands without opening a window, prints what happens and ends with an
+exit code, so it works in batch files, PowerShell scripts and other programs' schedules. In a console, typing
+`kudusync` in its folder finds it first (installed: `"%LOCALAPPDATA%\Programs\KUDUSYNC\kudusync"`).
+
+```
+kudusync --list                                  the pairs, their folders and how the last run went
+kudusync --sync "Photos backup"                  sync a pair now (by its name or the id --list shows)
+kudusync --sync "Photos backup" Work             several, one after another
+kudusync --sync --all                            the pairs in "Sync all"
+kudusync --sync "Photos backup" --preview        only say what would be done
+kudusync --help                                  every option
+```
+
+A pair that would delete a lot pauses for safety, as a scheduled run does: open KUDUSYNC and run it yourself if that's
+right. Each run is kept in KUDUSYNC's history with its log, marked as started from the command line. The exit code is 0
+when every pair synced, 1 when one had problems or conflicts or was paused or skipped (its drive not plugged in, say),
+2 when the command line was wrong and 3 when one failed. What it prints is in English, whatever language KUDUSYNC is
+in, so scripts can read it.
 
 ## Privacy
 

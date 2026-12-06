@@ -598,3 +598,4 @@ The network folder went away during the sync and didn't come back. What wasn't d
 The network folder went away. Waiting for it to come back (about two minutes at most)…	நெட்வொர்க் கோப்புறை போய்விட்டது. அது திரும்பக் காத்திருக்கிறது (அதிகபட்சம் சுமார் இரண்டு நிமிடங்கள்)…
 Catching up: {0}	Catching up: {0}
 Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}
+Command line	கட்டளை வரி

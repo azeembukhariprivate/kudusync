@@ -60,6 +60,7 @@ namespace Kudusync.Views
 
             Step("Mirror, update and move on NTFS, byte for byte", EngineRound);
             Step("Two-way sync: changes, deletions, conflicts", TwoWayRound);
+            Step("Syncing from a script (kudusync --sync, through KUDUSYNC.com)", ScriptRound);
             Step("Renames recognised by NTFS file ID (no copying)", RenameById);
             Step("A file in use is skipped, then copied next time", LockedFile);
             Step("Paths longer than 260 characters", LongPaths);
@@ -323,6 +324,72 @@ namespace Kudusync.Views
         // ================================================================== engine on real folders
 
         /// <summary>Mirror, update and move on real folders.</summary>
+        /// <summary>
+        /// The commands for scripts: a preview and its exit codes in this process, then a real sync through the console
+        /// helper next to the app (when the build put it there), as a script would run it.
+        /// </summary>
+        private static void ScriptRound()
+        {
+            var src = Dir("script-src");
+            var dst = Dir("script-dst");
+            Put(src, @"Holidayeach.jpg", Pattern(300_000, 11));
+            Put(src, "list.txt", Encoding.UTF8.GetBytes("milk"));
+            var pair = Pair("Script test", src, dst, SyncMode.Mirror);
+            DataStore.SavePairs(new[] { pair });
+            try
+            {
+                var output = new StringWriter();
+                ScriptOutput.Capture = output;
+                int previewCode, wrongCode;
+                try
+                {
+                    previewCode = Commands.Run(new[] { "--sync", "script test", "--preview" });
+                    wrongCode = Commands.Run(new[] { "--sync", "No such pair" });
+                }
+                finally
+                {
+                    ScriptOutput.Capture = null;
+                }
+                Note(output.ToString().Replace("\r\n", " | ").Replace("\n", " | "));
+                Expect(previewCode == ScriptExit.Done && output.ToString().Contains("beach.jpg") && !File.Exists(Path.Combine(dst, "list.txt")), "a preview that changes nothing");
+                Expect(wrongCode == ScriptExit.WrongUse, "2 for a pair that isn't there");
+
+                var helper = Path.ChangeExtension(AppInfo.ExePath, ".com");
+                if (!File.Exists(helper))
+                {
+                    Note("KUDUSYNC.com isn't next to the app (a local build), so the sync runs in this process.");
+                    ScriptOutput.Capture = new StringWriter();
+                    try { Expect(Commands.Run(new[] { "--sync", pair.Id }) == ScriptExit.Done, "synced"); }
+                    finally { ScriptOutput.Capture = null; }
+                }
+                else
+                {
+                    var start = new ProcessStartInfo(helper, Args.Join(new[] { "--data", DataStore.OverrideFolder, "--sync", "Script test" }))
+                    {
+                        UseShellExecute = false,
+                        RedirectStandardOutput = true,
+                        RedirectStandardError = true,
+                        CreateNoWindow = true,
+                        StandardOutputEncoding = Encoding.UTF8
+                    };
+                    using (var p = Process.Start(start))
+                    {
+                        var text = p.StandardOutput.ReadToEnd();
+                        p.WaitForExit(120000);
+                        Note("KUDUSYNC.com: " + text.Trim().Replace("\r\n", " | "));
+                        Expect(p.HasExited && p.ExitCode == ScriptExit.Done, "exit code 0 from KUDUSYNC.com (got " + (p.HasExited ? p.ExitCode.ToString() : "still running") + ")");
+                        Expect(text.Contains("Syncing \"Script test\"...") && text.Contains("Done: "), "its output came through");
+                    }
+                }
+                Expect(SameBytes(Path.Combine(src, @"Holiday\beach.jpg"), Path.Combine(dst, @"Holiday\beach.jpg")) && File.Exists(Path.Combine(dst, "list.txt")), "the files were synced");
+                Expect(RunLog.Latest(RunLog.All(), pair.Id)?.Trigger == Triggers.CommandLine, "kept in the history as started from the command line");
+            }
+            finally
+            {
+                DataStore.SavePairs(new FolderPair[0]);
+            }
+        }
+
         private static void EngineRound()
         {
             var src = Dir("mirror-src");

@@ -21,6 +21,8 @@ namespace Kudusync.Core
         public const string RightClick = "Right-click menu";
         /// <summary>Started because a network folder a scheduled run couldn't reach is back.</summary>
         public const string NetworkBack = "Network folder back";
+        /// <summary>Started by a script ("kudusync --sync").</summary>
+        public const string CommandLine = "Command line";
     }
 
     /// <summary>Runs a pair with nobody watching: scheduled runs, live sync and runs started from a notification.</summary>

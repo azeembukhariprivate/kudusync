@@ -73,6 +73,14 @@ out\KUDUSYNC\KUDUSYNC.exe --self-test        (Windows only; needs administrator 
   `src/KUDUSYNC/Lang/<code>.txt`, made and checked with kudu-common's `tools/lang.py`; when adding or changing a text,
   add it to every language file (`tools/lang.py check ../kudusync`).
 
+- Command line for scripts (1.8): `Core/Commands.cs` (`--list`; `--sync <pair>...` or `--all` (the pairs `InRunAll`),
+  by name in any case or id (`Find`: a name two pairs share is refused), each through `Runner.RunUnattended` with
+  `Triggers.CommandLine`, so the safety pause and history work as for scheduled runs; `--preview` plans only; exit 0
+  all synced, 1 problems/conflicts/paused/skipped, 2 wrong command line, 3 failed) on the shared
+  `ScriptArgs`/`ScriptOutput` (kudu-common's `Core/Scripting.cs`). `Program.Main` runs it after `--data`, before
+  anything else. `cli/` is kudu-common's console helper, built in the workflow as `KUDUSYNC.com`; the self-test syncs
+  through it (`ScriptRound`) and the workflow tries it from PowerShell and a batch file. Output stays in English.
+
 ## Shared code (kudu-common)
 
 The files listed in `.kudu-common` (the look and controls in `Controls/`, `Core/Admin.cs`, `AppInfo.cs`, `Args.cs`,

@@ -21,6 +21,7 @@ namespace Kudusync
         /// KUDUSYNC.exe --tray                   run in the notification area: live sync and drive notifications
         /// KUDUSYNC.exe --register-shell | --unregister   used by the installer
         /// KUDUSYNC.exe --self-test              automated checks for the build
+        /// KUDUSYNC.exe --list | --sync ...      for scripts, no window (Core/Commands.cs; --help lists them)
         /// Any of them can add --data "folder" to keep pairs and logs somewhere else (used by the self-test).
         /// </summary>
         [STAThread]
@@ -36,6 +37,8 @@ namespace Kudusync
 
             var data = Value("--data");
             if (!string.IsNullOrEmpty(data)) DataStore.OverrideFolder = data;
+
+            if (Commands.IsScript(args)) return Commands.Run(args);
 
             var app = new App();
             if (Has("--self-test")) return app.RunSelfTest();
