@@ -126,6 +126,7 @@ namespace Kudusync.Views
             {
                 _alertTimer.Interval = TimeSpan.FromMinutes(5);
                 CheckAlerts();
+                CatchUp();
             };
             _alertTimer.Start();
         }
@@ -151,6 +152,30 @@ namespace Kudusync.Views
                 Log("Alerts: " + ex.Message);
             }
             ShowIconState();
+        }
+
+        /// <summary>True while looking whether network folders are back.</summary>
+        private bool _catchingUp;
+
+        /// <summary>
+        /// Runs again the scheduled backups that couldn't reach their network folder, once it can be reached (looked at in
+        /// the background: a network folder that isn't there can take a while to answer).
+        /// </summary>
+        public void CatchUp()
+        {
+            if (_catchingUp) return;
+            List<(FolderPair Pair, string Share)> waiting;
+            try { waiting = Reconnect.Waiting(_pairs, RunLog.All(), DateTime.Now); }
+            catch (Exception ex) { Log("Catching up: " + ex.Message); return; }
+            if (waiting.Count == 0) return;
+            _catchingUp = true;
+            Task.Run(() => waiting.Where(w => NetworkShares.IsReachable(w.Share)).Select(w => w.Pair).ToList()).ContinueWith(t =>
+            {
+                _catchingUp = false;
+                var back = t.IsFaulted ? new List<FolderPair>() : t.Result;
+                Log($"Catching up: {waiting.Count} waiting for a network folder, {back.Count} back: {string.Join(", ", back.Select(p => p.Name))}");
+                RunPairs(back, Triggers.NetworkBack);
+            }, TaskScheduler.FromCurrentSynchronizationContext());
         }
 
         /// <summary>The icon with a red dot (a backup failed or was missed) or an orange one (one ran with problems).</summary>

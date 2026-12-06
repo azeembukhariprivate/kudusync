@@ -35,6 +35,8 @@ namespace Kudusync.Core
         [DataMember] public int Failed { get; set; }
         [DataMember] public long Bytes { get; set; }
         [DataMember] public string LogFile { get; set; }
+        /// <summary>The network folder that couldn't be reached: the run is done again once it's back.</summary>
+        [DataMember] public string WaitingFor { get; set; }
         /// <summary>The first few problems, for showing without opening the log.</summary>
         [DataMember] public List<string> Problems { get; set; } = new List<string>();
 

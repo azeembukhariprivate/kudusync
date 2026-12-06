@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	تم: أُعيدت {0} إلى {1}.
 {0} couldn't be put back (first: {1}).	تعذّرت إعادة {0} (الأول: {1}).
 Open the folder	فتح المجلد
 Stopped. The files put back so far are in the folder.	توقف. الملفات التي أُعيدت حتى الآن موجودة في المجلد.
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	لم يتم: تعذّر الوصول إلى مجلد الشبكة. سيتم في المزامنة التالية.
+The network folder went away; connected again after {0} seconds.	اختفى مجلد الشبكة؛ اتصل من جديد بعد {0} ثانية.
+The network folder went away and couldn't be reached again: {0}	اختفى مجلد الشبكة وتعذّر الوصول إليه من جديد: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	عاد مجلد الشبكة
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	اختفى مجلد الشبكة أثناء المزامنة ولم يعد. ما لم يتم سيتم في المزامنة التالية.
+The network folder went away. Waiting for it to come back (about two minutes at most)…	اختفى مجلد الشبكة. في انتظار عودته (دقيقتان تقريبًا على الأكثر)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

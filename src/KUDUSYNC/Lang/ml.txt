@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	കഴിഞ്ഞു: {0} {1}-ലേക്ക് �
 {0} couldn't be put back (first: {1}).	{0} തിരികെ വയ്ക്കാനായില്ല (ആദ്യത്തേത്: {1}).
 Open the folder	ഫോൾഡർ തുറക്കുക
 Stopped. The files put back so far are in the folder.	നിർത്തി. ഇതുവരെ തിരികെ വച്ച ഫയലുകൾ ഫോൾഡറിലുണ്ട്.
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	ചെയ്തില്ല: നെറ്റ്‌വർക്ക് ഫോൾഡറിൽ എത്താനായില്ല. അടുത്ത സിങ്കിൽ ചെയ്യും.
+The network folder went away; connected again after {0} seconds.	നെറ്റ്‌വർക്ക് ഫോൾഡർ പോയിരുന്നു; {0} സെക്കൻഡിനു ശേഷം വീണ്ടും കണക്റ്റ് ചെയ്തു.
+The network folder went away and couldn't be reached again: {0}	നെറ്റ്‌വർക്ക് ഫോൾഡർ പോയി, വീണ്ടും എത്താനായില്ല: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	നെറ്റ്‌വർക്ക് ഫോൾഡർ തിരിച്ചെത്തി
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	സിങ്കിനിടെ നെറ്റ്‌വർക്ക് ഫോൾഡർ പോയി, തിരിച്ചുവന്നില്ല. ചെയ്യാതെ പോയത് അടുത്ത സിങ്കിൽ ചെയ്യും.
+The network folder went away. Waiting for it to come back (about two minutes at most)…	നെറ്റ്‌വർക്ക് ഫോൾഡർ പോയി. തിരിച്ചുവരാൻ കാത്തിരിക്കുന്നു (ഏകദേശം രണ്ടു മിനിറ്റ് വരെ)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

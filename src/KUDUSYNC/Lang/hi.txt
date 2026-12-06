@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	हो गया: {0} {1} में वापस �
 {0} couldn't be put back (first: {1}).	{0} वापस नहीं रखी जा सकीं (पहली: {1})।
 Open the folder	फ़ोल्डर खोलें
 Stopped. The files put back so far are in the folder.	रोका गया। अब तक वापस रखी गई फ़ाइलें फ़ोल्डर में हैं।
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	नहीं हुआ: नेटवर्क फ़ोल्डर तक नहीं पहुँच सके। यह अगले सिंक में होगा।
+The network folder went away; connected again after {0} seconds.	नेटवर्क फ़ोल्डर चला गया था; {0} सेकंड बाद फिर से जुड़ गया।
+The network folder went away and couldn't be reached again: {0}	नेटवर्क फ़ोल्डर चला गया और फिर से उस तक नहीं पहुँच सके: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	नेटवर्क फ़ोल्डर वापस आया
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	सिंक के दौरान नेटवर्क फ़ोल्डर चला गया और वापस नहीं आया। जो नहीं हुआ, वह अगले सिंक में होगा।
+The network folder went away. Waiting for it to come back (about two minutes at most)…	नेटवर्क फ़ोल्डर चला गया। उसके वापस आने का इंतज़ार है (ज़्यादा से ज़्यादा लगभग दो मिनट)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

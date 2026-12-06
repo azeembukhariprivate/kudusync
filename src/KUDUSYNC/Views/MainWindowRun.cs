@@ -316,7 +316,8 @@ namespace Kudusync.Views
                     ? 0.85 * Math.Min(1, (double)p.BytesDone / p.BytesTotal) + 0.15 * p.Done / p.Total
                     : (double)p.Done / p.Total;
                 bar.Value = fraction * 1000;
-                current.Text = string.IsNullOrEmpty(p.Path) ? string.Empty : p.Path;
+                current.Text = p.Waiting ? Lang.T("The network folder went away. Waiting for it to come back (about two minutes at most)…")
+                    : string.IsNullOrEmpty(p.Path) ? string.Empty : p.Path;
                 var text = $"{p.Done:N0} of {Format.Count(p.Total, "step")}";
                 if (p.BytesTotal > 0)
                 {

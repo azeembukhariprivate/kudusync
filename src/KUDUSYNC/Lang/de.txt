@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	Fertig: {0} zurück nach {1}.
 {0} couldn't be put back (first: {1}).	{0} konnten nicht zurückkommen (zuerst: {1}).
 Open the folder	Ordner öffnen
 Stopped. The files put back so far are in the folder.	Gestoppt. Die bis jetzt zurückgebrachten Dateien sind im Ordner.
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	Nicht erledigt: Der Netzwerkordner war nicht erreichbar. Es wird beim nächsten Abgleich erledigt.
+The network folder went away; connected again after {0} seconds.	Der Netzwerkordner war weg; nach {0} Sekunden wieder verbunden.
+The network folder went away and couldn't be reached again: {0}	Der Netzwerkordner war weg und wurde nicht wieder erreicht: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	Netzwerkordner wieder da
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	Der Netzwerkordner war während des Abgleichs weg und kam nicht zurück. Was nicht erledigt wurde, wird beim nächsten Abgleich erledigt.
+The network folder went away. Waiting for it to come back (about two minutes at most)…	Der Netzwerkordner ist weg. Es wird gewartet, bis er zurückkommt (höchstens etwa zwei Minuten)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

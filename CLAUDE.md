@@ -55,6 +55,18 @@ out\KUDUSYNC\KUDUSYNC.exe --self-test        (Windows only; needs administrator 
   "kudusync:" link registered for the current user; the short notification when Windows can't); the scheduled run, the
   tray (every 5 minutes: icon with a red/orange dot) and the main window's banner (`ShowAlerts`) use them.
 
+- NAS and network shares (1.7): `Core/Reconnect.cs`. `Reconnect.IsConnectionLost` (Windows' network error numbers in an
+  IOException); `Executor.WaitForNetwork` (set by `SyncSession.Execute` when a side is a network folder): on a lost
+  connection it waits (`PatientWaits`, about two minutes), connects again and does the file again once; if it doesn't
+  come back, `LostConnection` is set, the rest is marked failed without trying, the run is Failed with `WaitingFor`.
+  Scheduled runs wait `PatientWaits` for a share at the start (`QuickWaits` otherwise). `WakeOnLan`: the server's hardware
+  address is noted while it's reachable (local addresses only, SendARP, `network-drives.txt` in the data folder) and the
+  magic packet is broadcast when a run can't reach it. `RunResult.WaitingFor` + `Reconnect.Waiting`: the tray's 5-minute
+  check (`Tray.CatchUp`) runs a scheduled backup that couldn't reach its share once it's reachable (trigger
+  `Triggers.NetworkBack`, once). `MappedDrives.ToNetworkPath`: a letter for a network folder becomes its `\\server\share`
+  path in `Locations.FromPath`, and for older pairs in `Locations.Resolve`. Tests use `Executor.FaultForTests` and
+  `SyncSession.WaitForNetworkForTests`; the self-test takes its share away mid-sync with `net share /delete`.
+
 - Other languages (1.3): the shared `Lang`/`LangUi` (kudu-common) put each window into the chosen language as it's shown.
   Texts made in code for lists, the tray menu and its balloons, notifications, schedules and the run summary call
   `Lang.T` (`Model.cs`, `RunLog.cs`, `Locations.cs`, `Tray.cs`, `Notifier.cs`); the log files' own labels stay in English. Texts are in

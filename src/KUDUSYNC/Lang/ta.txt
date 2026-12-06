@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	முடிந்தது: {0} {1}-இல் த�
 {0} couldn't be put back (first: {1}).	{0} திரும்ப வைக்க முடியவில்லை (முதலாவது: {1}).
 Open the folder	கோப்புறையைத் திற
 Stopped. The files put back so far are in the folder.	நிறுத்தப்பட்டது. இதுவரை திரும்ப வைத்த கோப்புகள் கோப்புறையில் உள்ளன.
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	செய்யப்படவில்லை: நெட்வொர்க் கோப்புறையை அடைய முடியவில்லை. அடுத்த ஒத்திசைவில் செய்யப்படும்.
+The network folder went away; connected again after {0} seconds.	நெட்வொர்க் கோப்புறை போய்விட்டது; {0} விநாடிகளுக்குப் பிறகு மீண்டும் இணைந்தது.
+The network folder went away and couldn't be reached again: {0}	நெட்வொர்க் கோப்புறை போய்விட்டது, மீண்டும் அடைய முடியவில்லை: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	நெட்வொர்க் கோப்புறை திரும்பியது
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	ஒத்திசைவின்போது நெட்வொர்க் கோப்புறை போய்விட்டது, திரும்பவில்லை. செய்யப்படாதவை அடுத்த ஒத்திசைவில் செய்யப்படும்.
+The network folder went away. Waiting for it to come back (about two minutes at most)…	நெட்வொர்க் கோப்புறை போய்விட்டது. அது திரும்பக் காத்திருக்கிறது (அதிகபட்சம் சுமார் இரண்டு நிமிடங்கள்)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

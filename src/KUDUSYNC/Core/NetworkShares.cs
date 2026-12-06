@@ -3,6 +3,7 @@
 using System;
 using System.ComponentModel;
 using System.IO;
+using System.Linq;
 using System.Runtime.InteropServices;
 using System.Threading;
 
@@ -88,25 +89,37 @@ namespace Kudusync.Core
         /// Makes sure the share can be opened, signing in with the saved login if needed. Tries a few times, since a
         /// share can take a moment to wake up (or Wi-Fi to connect). Returns null when it's reachable, or why not.
         /// </summary>
-        public static string Connect(string path, int attempts = 3, int waitSeconds = 5, CancellationToken token = default)
+        public static string Connect(string path, int attempts = 3, int waitSeconds = 5, CancellationToken token = default) =>
+            Connect(path, Enumerable.Repeat(waitSeconds, Math.Max(0, attempts - 1)).ToArray(), token, out _);
+
+        /// <summary>
+        /// Makes sure the share can be opened, waiting <paramref name="waits"/> seconds before each new try. A network
+        /// drive that's asleep is woken once (when its hardware address was noted before). Returns null when it's
+        /// reachable, or why not; <paramref name="loginRefused"/> says the login itself was refused, so trying again
+        /// later won't help.
+        /// </summary>
+        public static string Connect(string path, int[] waits, CancellationToken token, out bool loginRefused)
         {
+            loginRefused = false;
             var share = Paths.ShareRoot(path);
             if (share == null) return "This isn't a network path.";
             string problem = null;
-            for (var attempt = 1; attempt <= Math.Max(1, attempts); attempt++)
+            var woken = false;
+            for (var attempt = 0; attempt <= waits.Length; attempt++)
             {
-                if (Reachable(share)) return null;
+                if (Reachable(share)) return Reached(share);
                 var login = LoadLogin(share);
                 if (login != null)
                 {
                     var code = Native.WNetAddConnection2(new Native.NETRESOURCE { lpRemoteName = share }, login.Password, login.User, 0);
                     if (code == 0 || code == 1219 /* already connected with other credentials */)
                     {
-                        if (Reachable(share)) return null;
+                        if (Reachable(share)) return Reached(share);
                     }
                     else if (code == 1326 || code == 86 || code == 1909 || code == 1330)
                     {
                         // Wrong user name or password, locked or expired account: trying again won't help.
+                        loginRefused = true;
                         return $"Couldn't sign in to {share}: {new Win32Exception(code).Message.TrimEnd('.', ' ')}. Edit the pair to update the login.";
                     }
                     else problem = $"Couldn't connect to {share}: {new Win32Exception(code).Message.TrimEnd('.', ' ')}.";
@@ -114,9 +127,25 @@ namespace Kudusync.Core
                 else problem = $"Couldn't reach {share}. Check that it's switched on and connected to the network" +
                                " (if it needs a login, edit the pair and sign in).";
 
-                if (attempt < attempts && token.WaitHandle.WaitOne(TimeSpan.FromSeconds(waitSeconds))) break;
+                if (attempt == waits.Length) break;
+                if (!woken) woken = WakeOnLan.Wake(share);
+                if (token.WaitHandle.WaitOne(TimeSpan.FromSeconds(waits[attempt]))) break;
             }
             return problem ?? $"Couldn't reach {share}.";
+        }
+
+        /// <summary>A share was reached: its hardware address is noted (in the background) for waking it another time.</summary>
+        private static string Reached(string share)
+        {
+            System.Threading.Tasks.Task.Run(() => WakeOnLan.Remember(share));
+            return null;
+        }
+
+        /// <summary>True when a network folder can be reached now, without signing in or waiting (for checking in the background).</summary>
+        public static bool IsReachable(string path)
+        {
+            var share = Paths.ShareRoot(path);
+            return share != null && Reachable(share);
         }
 
         /// <summary>Tests a user name and password against a share without keeping the connection.</summary>

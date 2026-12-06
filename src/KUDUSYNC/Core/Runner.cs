@@ -19,6 +19,8 @@ namespace Kudusync.Core
         public const string Plugged = "Drive plugged in";
         /// <summary>Started from File Explorer's right-click menu.</summary>
         public const string RightClick = "Right-click menu";
+        /// <summary>Started because a network folder a scheduled run couldn't reach is back.</summary>
+        public const string NetworkBack = "Network folder back";
     }
 
     /// <summary>Runs a pair with nobody watching: scheduled runs, live sync and runs started from a notification.</summary>
@@ -48,6 +50,7 @@ namespace Kudusync.Core
             {
                 result.Status = problem.NotConnected ? RunStatus.Skipped : RunStatus.Failed;
                 result.Message = problem.Message;
+                result.WaitingFor = problem.Share;
             }
             catch (OperationCanceledException)
             {

@@ -24,6 +24,8 @@ namespace Kudusync.Core
         public long BytesTotal { get; set; }
         /// <summary>How many actions failed.</summary>
         public int Failed { get; set; }
+        /// <summary>True while waiting for a network folder that went away to come back.</summary>
+        public bool Waiting { get; set; }
     }
 
     /// <summary>
@@ -77,6 +79,18 @@ namespace Kudusync.Core
         /// <summary>Progress, a few times a second.</summary>
         public event Action<RunProgress> Progress;
 
+        /// <summary>
+        /// Called when a network folder goes away during the run: waits for it to come back (returns null) or says why it
+        /// didn't. Null when neither folder is on the network.
+        /// </summary>
+        public Func<CancellationToken, string> WaitForNetwork { get; set; }
+
+        /// <summary>Set when a network folder went away and didn't come back: why. Nothing more was done after that.</summary>
+        public string LostConnection { get; private set; }
+
+        /// <summary>For the tests: an error to throw before doing an action (to act out a network folder going away).</summary>
+        public static Func<SyncAction, Exception> FaultForTests;
+
         /// <summary>What was done, a line each.</summary>
         public List<string> Log { get; } = new List<string>();
 
@@ -106,22 +120,58 @@ namespace Kudusync.Core
                     _progress.Path = action.Path;
                     Report(true);
                     var bytesBefore = _progress.BytesDone;
-                    try
+                    if (LostConnection != null)
                     {
-                        Do(action, token);
-                        if (action.State == ActionState.Pending) action.State = ActionState.Done;
-                    }
-                    catch (OperationCanceledException)
-                    {
-                        throw;
-                    }
-                    catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is System.Security.SecurityException ||
-                                               ex is CryptographicException || ex is NotSupportedException || ex is ArgumentException)
-                    {
+                        // The network folder went away and didn't come back: nothing more is tried (it would only fail
+                        // slowly); the next sync does it.
                         action.State = ActionState.Failed;
-                        action.Error = Explain(ex, action);
+                        action.Error = "Not done: the network folder couldn't be reached. It'll be done at the next sync.";
                         _progress.Failed++;
                         _progress.BytesDone = bytesBefore + (action.IsCopy ? action.Size : 0);
+                    }
+                    else
+                    {
+                        for (var attempt = 1; ; attempt++)
+                        {
+                            try
+                            {
+                                var fault = FaultForTests?.Invoke(action);
+                                if (fault != null) throw fault;
+                                Do(action, token);
+                                if (action.State == ActionState.Pending) action.State = ActionState.Done;
+                            }
+                            catch (OperationCanceledException)
+                            {
+                                throw;
+                            }
+                            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is System.Security.SecurityException ||
+                                                       ex is CryptographicException || ex is NotSupportedException || ex is ArgumentException)
+                            {
+                                _progress.BytesDone = bytesBefore;
+                                if (attempt == 1 && WaitForNetwork != null && Reconnect.IsConnectionLost(ex))
+                                {
+                                    // The network folder went away: wait for it to come back, then do this file again.
+                                    var since = DateTime.Now;
+                                    _progress.Path = action.Path;
+                                    _progress.Waiting = true;
+                                    Report(true);
+                                    var problem = WaitForNetwork(token);
+                                    _progress.Waiting = false;
+                                    if (problem == null)
+                                    {
+                                        Log.Add($"The network folder went away; connected again after {(DateTime.Now - since).TotalSeconds:0} seconds.");
+                                        continue;
+                                    }
+                                    LostConnection = problem;
+                                    Log.Add("The network folder went away and couldn't be reached again: " + problem);
+                                }
+                                action.State = ActionState.Failed;
+                                action.Error = Explain(ex, action);
+                                _progress.Failed++;
+                                _progress.BytesDone = bytesBefore + (action.IsCopy ? action.Size : 0);
+                            }
+                            break;
+                        }
                     }
                     WriteLog(action);
                     _progress.Done++;

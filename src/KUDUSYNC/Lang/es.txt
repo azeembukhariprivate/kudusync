@@ -589,3 +589,12 @@ Done: {0} put back into {1}.	Hecho: {0} vueltos a poner en {1}.
 {0} couldn't be put back (first: {1}).	No se pudieron volver a poner {0} (el primero: {1}).
 Open the folder	Abrir la carpeta
 Stopped. The files put back so far are in the folder.	Detenido. Los archivos puestos hasta ahora están en la carpeta.
+Not done: the network folder couldn't be reached. It'll be done at the next sync.	No hecho: no se pudo llegar a la carpeta de red. Se hará en la próxima sincronización.
+The network folder went away; connected again after {0} seconds.	La carpeta de red desapareció; conectada de nuevo tras {0} segundos.
+The network folder went away and couldn't be reached again: {0}	La carpeta de red desapareció y no se pudo volver a llegar a ella: {0}
+A hardware address has 6 bytes.	A hardware address has 6 bytes.
+Network folder back	Carpeta de red de vuelta
+The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.	La carpeta de red desapareció durante la sincronización y no volvió. Lo que no se hizo se hará en la próxima sincronización.
+The network folder went away. Waiting for it to come back (about two minutes at most)…	La carpeta de red desapareció. Esperando a que vuelva (unos dos minutos como mucho)…
+Catching up: {0}	Catching up: {0}
+Catching up: {0} waiting for a network folder, {1} back: {2}	Catching up: {0} waiting for a network folder, {1} back: {2}

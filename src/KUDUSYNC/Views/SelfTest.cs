@@ -558,11 +558,71 @@ namespace Kudusync.Views
             File.Move(Path.Combine(src, "b.txt"), Path.Combine(src, "c.txt"));
             r = Sync(pair, plan => Expect(plan.Renamed == 1, "rename recognised over the network"));
 
+            // The share goes away in the middle of a sync and comes back: the sync waits, connects again and carries on.
+            for (var i = 0; i < 6; i++) Put(src, $@"Away\{i}.bin", Pattern(300_000, 52 + i));
+            var count = 0;
+            System.Threading.Tasks.Task back = null;
+            Executor.FaultForTests = a =>
+            {
+                if (a.IsCopy && ++count == 3)
+                {
+                    var (gone, says) = Exec("net.exe", "share KuduSyncTest /delete /y");
+                    Expect(gone == 0, "the share is taken away: " + says);
+                    back = System.Threading.Tasks.Task.Run(() =>
+                    {
+                        Thread.Sleep(8000);
+                        Exec("net.exe", $"share KuduSyncTest=\"{folder}\" /grant:everyone,full");
+                    });
+                }
+                return null;
+            };
+            var waitedFrom = DateTime.UtcNow;
+            try { r = Sync(pair); }
+            finally { Executor.FaultForTests = null; }
+            back?.Wait(30000);
+            Expect(r.Status == RunStatus.Ok && r.Copied == 6, "the sync carried on when the share came back: " + r.StatusText + " " + r.Summary + " " + string.Join("; ", r.Problems));
+            Expect(File.ReadAllText(r.LogFile).Contains("connected again"), "the log says it connected again");
+            Expect(Enumerable.Range(0, 6).All(i => SameBytes(Path.Combine(src, $@"Away\{i}.bin"), Path.Combine(folder, $@"Backup\Away\{i}.bin"))), "every file arrived intact");
+            Note($"share away and back during a sync: {(DateTime.UtcNow - waitedFrom).TotalSeconds:0}s in all");
+
+            // A drive letter that stands for the share is kept as the network folder (scheduled runs don't see letters).
+            var used = new HashSet<char>(DriveInfo.GetDrives().Select(d => char.ToUpperInvariant(d.Name[0])));
+            var letter = "QRSTUVWXYZ".First(c => !used.Contains(c)) + ":";
+            var (mapped, mapSays) = Exec("net.exe", $@"use {letter} \\localhost\KuduSyncTest /persistent:no");
+            Expect(mapped == 0, "the share gets a drive letter: " + mapSays);
+            try
+            {
+                var viaLetter = Locations.FromPath(letter + @"\Backup");
+                Expect(viaLetter.Path.Equals(@"\\localhost\KuduSyncTest\Backup", StringComparison.OrdinalIgnoreCase) && viaLetter.IsNetwork,
+                    "a folder on the letter is kept as the network folder: " + viaLetter.Path);
+                var old = Locations.Resolve(new Location { Path = letter + @"\Backup" });
+                Expect(old.Ok && old.Root.Equals(@"\\localhost\KuduSyncTest\Backup", StringComparison.OrdinalIgnoreCase), "a pair made with the letter uses the network folder: " + old.Root + " " + old.Problem);
+            }
+            finally
+            {
+                Exec("net.exe", $"use {letter} /delete /y");
+            }
+
+            // A scheduled run that couldn't reach its share: told it's waiting for it, and caught up once it's back.
             var offline = Pair("Offline share", src, @"\\kudusync-no-such-server\share", SyncMode.Mirror);
             var started = DateTime.UtcNow;
             r = Runner.RunUnattended(offline, Triggers.Scheduled);
             Expect(r.Status == RunStatus.Failed && r.Message.Contains("kudusync-no-such-server"), "unreachable share reported: " + r.Message);
-            Note($"unreachable share reported after {(DateTime.UtcNow - started).TotalSeconds:0}s");
+            Expect(r.WaitingFor != null && r.WaitingFor.Equals(@"\\kudusync-no-such-server\share", StringComparison.OrdinalIgnoreCase), "it waits for the share: " + r.WaitingFor);
+            Note($"unreachable share reported after {(DateTime.UtcNow - started).TotalSeconds:0}s (a scheduled run waits for it to wake)");
+            Expect(!NetworkShares.IsReachable(r.WaitingFor) && NetworkShares.IsReachable(@"\\localhost\KuduSyncTest"), "telling a share that's there from one that isn't");
+            var late = new RunResult { PairId = pair.Id, PairName = pair.Name, Trigger = Triggers.Scheduled, Started = DateTime.Now.AddMinutes(-30), Status = RunStatus.Failed, WaitingFor = @"\\localhost\KuduSyncTest" };
+            pair.Schedule = new Schedule { Kind = ScheduleKind.Daily, Time = "03:00" };
+            var waiting = Reconnect.Waiting(new[] { pair, offline }, new List<RunResult> { late, r }, DateTime.Now);
+            Expect(waiting.Count == 2 && waiting.Where(w => NetworkShares.IsReachable(w.Share)).Select(w => w.Pair).SequenceEqual(new[] { pair }),
+                "only the backup whose share is back is run again");
+            Put(src, "caught up.txt", Pattern(5000, 59));
+            r = Runner.RunUnattended(pair, Triggers.NetworkBack);
+            Expect(r.Status == RunStatus.Ok && File.Exists(Path.Combine(folder, @"Backup\caught up.txt")), "the missed backup is done: " + r.Summary);
+
+            // Waking a network drive: the packet goes out on the local network.
+            WakeOnLan.Note("kudusync-sleepy-nas", WakeOnLan.ParseMac("02-00-5E-10-00-01"));
+            Expect(WakeOnLan.Wake(@"\\kudusync-sleepy-nas\backup"), "the wake-up packet is sent");
         }
 
         // ================================================================== Task Scheduler

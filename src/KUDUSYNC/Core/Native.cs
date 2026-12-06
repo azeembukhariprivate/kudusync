@@ -102,6 +102,14 @@ namespace Kudusync.Core
         [DllImport("mpr.dll", CharSet = CharSet.Unicode)]
         public static extern int WNetCancelConnection2(string name, int flags, [MarshalAs(UnmanagedType.Bool)] bool force);
 
+        /// <summary>The network folder a drive letter is connected to ("Z:" gives "\\nas\share").</summary>
+        [DllImport("mpr.dll", CharSet = CharSet.Unicode)]
+        public static extern int WNetGetConnection(string localName, System.Text.StringBuilder remoteName, ref int length);
+
+        /// <summary>Asks the local network which device has an address (its hardware address, for waking it).</summary>
+        [DllImport("iphlpapi.dll")]
+        public static extern int SendARP(uint destination, uint source, byte[] macAddress, ref int length);
+
         // ---------------------------------------------------------------- Credential Manager
 
         /// <summary>Windows' constants for saved logins.</summary>

@@ -101,6 +101,9 @@ namespace Kudusync.Core
         public static Location FromPath(string path)
         {
             path = Paths.Normalize(path);
+            // A drive letter that stands for a network folder is kept as the network folder itself: scheduled runs
+            // (and runs as administrator) don't see the letters connected in File Explorer.
+            path = MappedDrives.ToNetworkPath(path) ?? path;
             var location = new Location { Path = path };
             if (Paths.IsUnc(path)) return location;
             var volume = VolumeInfo.Of(path);
@@ -132,6 +135,12 @@ namespace Kudusync.Core
             }
 
             var drive = Paths.DriveOf(location.Path);
+            if (string.IsNullOrEmpty(location.VolumeSerial) && MappedDrives.ToNetworkPath(location.Path) is string network)
+            {
+                // A pair made before 1.7 with a drive letter for a network folder: the network folder is used.
+                result.Root = network;
+                return result;
+            }
             if (string.IsNullOrEmpty(location.VolumeSerial) || drive == null || !Paths.IsWindows)
             {
                 result.Root = Paths.Normalize(location.Path);

@@ -14,10 +14,17 @@ namespace Kudusync.Core
         /// <summary>
         /// A problem that stops the run (notConnected: a folder wasn't there, so a scheduled run can wait).
         /// </summary>
-        public SyncProblem(string message, bool notConnected = false) : base(message) => NotConnected = notConnected;
+        public SyncProblem(string message, bool notConnected = false, string share = null) : base(message)
+        {
+            NotConnected = notConnected;
+            Share = share;
+        }
 
         /// <summary>A drive or share isn't there (a scheduled run then just notes it, without a notification).</summary>
         public bool NotConnected { get; }
+
+        /// <summary>The network folder that couldn't be reached (so the run can be done once it's back), or null.</summary>
+        public string Share { get; }
     }
 
     public sealed class SafetyIssue
@@ -82,14 +89,15 @@ namespace Kudusync.Core
         public string RightRoot => Right?.Root;
 
         /// <summary>Gets a pair ready to run. Throws <see cref="SyncProblem"/> when it can't run now.</summary>
-        public static SyncSession Open(FolderPair pair, string trigger, CancellationToken token = default, int networkAttempts = 3)
+        public static SyncSession Open(FolderPair pair, string trigger, CancellationToken token = default, int[] networkWaits = null)
         {
             var runLock = PairLock.TryTake(pair.Id);
             if (runLock == null) throw new SyncProblem($"\"{pair.Name}\" is already running.");
             var session = new SyncSession(pair, trigger, runLock);
             try
             {
-                session.Find(token, networkAttempts);
+                // Nobody is watching a scheduled run, so it waits longer for a network folder (one that's asleep is woken).
+                session.Find(token, networkWaits ?? (trigger == Triggers.Scheduled ? Reconnect.PatientWaits : Reconnect.QuickWaits));
                 return session;
             }
             catch
@@ -100,10 +108,10 @@ namespace Kudusync.Core
         }
 
         /// <summary>Finds both folders (connecting to network folders, retrying a few times).</summary>
-        private void Find(CancellationToken token, int networkAttempts)
+        private void Find(CancellationToken token, int[] networkWaits)
         {
-            Left = Locate(Pair.Left, Pair.LeftTitle, token, networkAttempts);
-            Right = Locate(Pair.Right, Pair.RightTitle, token, networkAttempts);
+            Left = Locate(Pair.Left, Pair.LeftTitle, token, networkWaits);
+            Right = Locate(Pair.Right, Pair.RightTitle, token, networkWaits);
 
             if (Paths.Overlap(Left.Root, Right.Root))
                 throw new SyncProblem($"The two folders are the same, or one is inside the other ({Paths.Display(Left.Root)} and {Paths.Display(Right.Root)}). Edit the pair to choose different folders.");
@@ -127,14 +135,15 @@ namespace Kudusync.Core
         }
 
         /// <summary>Finds one folder.</summary>
-        private static ResolvedLocation Locate(Location location, string title, CancellationToken token, int networkAttempts)
+        private static ResolvedLocation Locate(Location location, string title, CancellationToken token, int[] networkWaits)
         {
             var resolved = Locations.Resolve(location);
             if (!resolved.Ok) throw new SyncProblem(title + ": " + resolved.Problem, resolved.NotConnected);
-            if (location.IsNetwork && Paths.IsWindows)
+            // A network folder, or a drive letter that stands for one (found as its network path).
+            if (Paths.IsUnc(resolved.Root) && Paths.IsWindows)
             {
-                var problem = NetworkShares.Connect(location.Path, networkAttempts, 5, token);
-                if (problem != null) throw new SyncProblem(title + ": " + problem);
+                var problem = NetworkShares.Connect(resolved.Root, networkWaits, token, out var loginRefused);
+                if (problem != null) throw new SyncProblem(title + ": " + problem, false, loginRefused ? null : Paths.ShareRoot(resolved.Root));
             }
             return resolved;
         }
@@ -271,6 +280,17 @@ namespace Kudusync.Core
 
             _executor = new Executor(Pair, Left.Root, Right.Root, LeftTree, RightTree, result.Started);
             if (progress != null) _executor.Progress += progress;
+            var shares = new[] { Left.Root, Right.Root }.Where(Paths.IsUnc).ToList();
+            if (shares.Count > 0 || WaitForNetworkForTests != null)
+                _executor.WaitForNetwork = WaitForNetworkForTests ?? (t =>
+                {
+                    foreach (var share in shares)
+                    {
+                        var problem = NetworkShares.Connect(share, Reconnect.PatientWaits, t, out _);
+                        if (problem != null) return problem;
+                    }
+                    return null;
+                });
             var finished = _executor.Run(Plan, token);
 
             if (Pair.Mode != SyncMode.Move)
@@ -293,13 +313,23 @@ namespace Kudusync.Core
 
             Fill(result, Plan);
             result.Status = !finished ? RunStatus.Stopped
+                : _executor.LostConnection != null ? RunStatus.Failed
                 : result.Failed > 0 || Plan.Actions.Any(a => a.State == ActionState.Done && a.Error != null) || Notes.Count > 0 ? RunStatus.Warnings
                 : RunStatus.Ok;
+            if (_executor.LostConnection != null && finished)
+            {
+                // Done again by itself once the network folder is back (the tray looks every few minutes).
+                result.Message = "The network folder went away during the sync and didn't come back. What wasn't done will be done at the next sync.";
+                result.WaitingFor = shares.Select(Paths.ShareRoot).FirstOrDefault();
+            }
             result.Finished = DateTime.Now;
             result.LogFile = RunLog.WriteText(result, Left.Root, Right.Root, Pair, Notes, _executor.Log);
             RunLog.Add(result);
             return result;
         }
+
+        /// <summary>For the tests: stands in for waiting for a network folder that went away (null: it's back).</summary>
+        public static Func<CancellationToken, string> WaitForNetworkForTests;
 
         /// <summary>Copies the plan's counts into a run's result.</summary>
         public static void Fill(RunResult result, Plan plan)
