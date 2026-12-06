@@ -332,7 +332,7 @@ namespace Kudusync.Views
         {
             var src = Dir("script-src");
             var dst = Dir("script-dst");
-            Put(src, @"Holidayeach.jpg", Pattern(300_000, 11));
+            Put(src, @"Holiday\beach.jpg", Pattern(300_000, 11));
             Put(src, "list.txt", Encoding.UTF8.GetBytes("milk"));
             var pair = Pair("Script test", src, dst, SyncMode.Mirror);
             DataStore.SavePairs(new[] { pair });
