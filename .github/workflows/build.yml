@@ -123,9 +123,9 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force artifacts | Out-Null
-          # The marker file makes the portable copy keep its pairs and logs in a Data folder beside it.
+          # The marker file makes the portable copy keep its settings and files in a Data folder beside it.
           Copy-Item -Recurse out/KUDUSYNC out/portable
-          Set-Content out/portable/KUDUSYNC.portable "KUDUSYNC keeps its pairs and logs in the Data folder next to it. Delete this file to use %LOCALAPPDATA%\KUDUSYNC instead."
+          Set-Content out/portable/KUDUSYNC.portable "KUDUSYNC keeps its settings and files in the Data folder next to it. Delete this file to keep them in Windows' usual places instead."
           Compress-Archive -Path out/portable/* -DestinationPath "artifacts/KUDUSYNC-${{ steps.ver.outputs.version }}-portable.zip"
 
       - name: Make installer

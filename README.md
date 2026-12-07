@@ -65,7 +65,7 @@ Files are compared by size and modified time (allowing for the 2-second precisio
 **[Download the installer](https://github.com/azeembukhariprivate/kudusync/releases/latest/download/KUDUSYNC-setup.exe)** (`KUDUSYNC-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kudusync/releases/latest):
 
 - `KUDUSYNC-x.y.z-setup.exe` installs KUDUSYNC for your Windows account (no administrator rights needed).
-- `KUDUSYNC-x.y.z-portable.zip` runs without installing: unzip it anywhere and open `KUDUSYNC.exe`. The portable copy keeps its pairs and logs in a `Data` folder beside it.
+- `KUDUSYNC-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUSYNC.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUSYNC already has on that PC. (Delete `KUDUSYNC.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11 (the .NET Framework 4.8 it uses is already part of Windows).
 

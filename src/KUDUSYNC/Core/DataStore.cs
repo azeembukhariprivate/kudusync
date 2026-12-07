@@ -17,9 +17,6 @@ namespace Kudusync.Core
     /// </summary>
     public static class DataStore
     {
-        /// <summary>A file next to the app that makes it keep its data there (portable).</summary>
-        public const string PortableMarker = "KUDUSYNC.portable";
-
         /// <summary>The data folder, once worked out.</summary>
         private static string _folder;
 
@@ -32,16 +29,13 @@ namespace Kudusync.Core
             {
                 if (!string.IsNullOrEmpty(OverrideFolder)) return OverrideFolder;
                 if (_folder != null) return _folder;
-                var exeDir = Path.GetDirectoryName(AppInfo.ExePath) ?? string.Empty;
-                _folder = File.Exists(Path.Combine(exeDir, PortableMarker))
-                    ? Path.Combine(exeDir, "Data")
-                    : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "KUDUSYNC");
+                _folder = Portable.Folder; // "Data" next to the app when portable (kudu-common's Core/Portable.cs)
                 return _folder;
             }
         }
 
         /// <summary>True when the app keeps its data next to itself.</summary>
-        public static bool IsPortable => string.IsNullOrEmpty(OverrideFolder) && File.Exists(Path.Combine(Path.GetDirectoryName(AppInfo.ExePath) ?? string.Empty, PortableMarker));
+        public static bool IsPortable => string.IsNullOrEmpty(OverrideFolder) && Portable.IsOn;
 
         /// <summary>The folder pairs.</summary>
         public static string PairsFile => Path.Combine(Folder, "pairs.json");
